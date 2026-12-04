@@ -14,7 +14,7 @@
     <td>Blind Transients</td>
   </tr>
 </table>
-Last Updated: 2026-12-04 08:16:28.786 UTC.
+Last Updated: 2026-12-04 22:55:24.273 UTC.
 A CSV of this table (with IPN regions) is available <a href="needsReview.csv">here</a>.
 <h2>Non-Fermi / EP events the circular parser could not complete (37)</h2>
 <p>Trigger times and positions come from fixed rules on the GCN circular text. These rows fell through:
@@ -65,6 +65,16 @@ no trigger time is stated in a form the rules read, or no position passed the ch
       <td><a href="circulars/GRB250211A.html">Circulars</a></td>
     </tr>
     <tr>
+      <td>GRB 241128B</td>
+      <td>non_fermi_grb</td>
+      <td>2024-11-28 05:22:24.000</td>
+      <td>IPN region not usable (no corners / annulus parsed, no map)</td>
+      <td>GCN 38388 (explicit trigger/T0, prompt instrument; reference GCN 38388)</td>
+      <td>IPN region only</td>
+      <td>38388, 38399</td>
+      <td><a href="circulars/GRB241128B.html">Circulars</a></td>
+    </tr>
+    <tr>
       <td>GRB 240626B</td>
       <td>non_fermi_grb</td>
       <td>2024-06-26 00:00:00.000</td>
@@ -73,16 +83,6 @@ no trigger time is stated in a form the rules read, or no position passed the ch
       <td>no localization published</td>
       <td>37068</td>
       <td><a href="circulars/GRB240626B.html">Circulars</a></td>
-    </tr>
-    <tr>
-      <td>GRB 240531A</td>
-      <td>non_fermi_grb</td>
-      <td>2024-05-31 18:54:11.200</td>
-      <td>IPN region only</td>
-      <td>GCN 36586 (prompt instrument; reference GCN 36586); spread 1 s</td>
-      <td>IPN region only</td>
-      <td>36586, 36624</td>
-      <td><a href="circulars/GRB240531A.html">Circulars</a></td>
     </tr>
     <tr>
       <td>GRB 230916A</td>
@@ -210,7 +210,7 @@ no trigger time is stated in a form the rules read, or no position passed the ch
       <td>2021-03-20 22:15:00.000</td>
       <td>trigger time stated to the minute only</td>
       <td>GCN 29676 (prompt instrument; reference GCN 29676); minute precision only</td>
-      <td>maxi GCN 29676: dec coordinate, error phrase + systematic in quadrature</td>
+      <td>maxi GCN 29676: decimal RA/Dec, error phrase + systematic in quadrature</td>
       <td>29676</td>
       <td><a href="circulars/GRB210320A.html">Circulars</a></td>
     </tr>
@@ -290,7 +290,7 @@ no trigger time is stated in a form the rules read, or no position passed the ch
       <td>2019-07-19 03:14:00.000</td>
       <td>trigger time stated to the minute only</td>
       <td>GCN 25101 (prompt instrument; reference GCN 25101); minute precision only</td>
-      <td>integral GCN 25101: dec coordinate, error phrase</td>
+      <td>integral GCN 25101: decimal RA/Dec, error phrase</td>
       <td>25101</td>
       <td><a href="circulars/GRB190719B.html">Circulars</a></td>
     </tr>
@@ -310,7 +310,7 @@ no trigger time is stated in a form the rules read, or no position passed the ch
       <td>2018-12-05 08:41:00.000</td>
       <td>trigger time stated to the minute only</td>
       <td>GCN 23512 (prompt instrument; reference GCN 23512); minute precision only</td>
-      <td>integral GCN 23512: dec coordinate, error phrase</td>
+      <td>integral GCN 23512: decimal RA/Dec, error phrase</td>
       <td>23512</td>
       <td><a href="circulars/GRB181205A.html">Circulars</a></td>
     </tr>
@@ -400,13 +400,13 @@ no trigger time is stated in a form the rules read, or no position passed the ch
       <td>2024-04-26 00:00:00.000</td>
       <td>no trigger time stated (TESS search skipped)</td>
       <td>date only (event name / first circular); no trigger time found</td>
-      <td>optical GCN 36331: sex coordinate, optical default 1 arcsec</td>
+      <td>optical GCN 36331: sexagesimal RA/Dec, optical default 1 arcsec</td>
       <td>36313, 36315, 36317, 36320, 36322, 36323, 36325, 36326, 36327, 36329, 36331, 36332, 36347</td>
       <td><a href="circulars/EP240426a.html">Circulars</a></td>
     </tr>
   </tbody>
 </table>
-<h2>GRBs with no localization published (187)</h2>
+<h2>GRBs with no localization published (179)</h2>
 <p>No circular for these events gives a position (gamma-ray-only detections). They stay in the catalog
 with FOV Status "Missing localization"; the TESS sector follows from the trigger time, for a search of all
 16 camera/CCD combinations. A CSV of this table is available <a href="noLocalization.csv">here</a>.</p>
@@ -492,17 +492,6 @@ with FOV Status "Missing localization"; the TESS sector follows from the trigger
       <td><a href="circulars/GRB260731A.html">Circulars</a></td>
     </tr>
     <tr>
-      <td>GRB 260730B</td>
-      <td>non_fermi_grb</td>
-      <td>2026-07-30 13:13:49.456</td>
-      <td>106</td>
-      <td>yes</td>
-      <td>GCN 45293 (explicit trigger/T0, prompt instrument; reference GCN 45293)</td>
-      <td>IPN; AstroSat-CZTI; CALET; Glowbug; NuSTAR</td>
-      <td>45262, 45265, 45284, 45293, 46045</td>
-      <td><a href="circulars/GRB260730B.html">Circulars</a></td>
-    </tr>
-    <tr>
       <td>GRB 260721A</td>
       <td>non_fermi_grb</td>
       <td>2026-07-21 01:17:00.710</td>
@@ -523,17 +512,6 @@ with FOV Status "Missing localization"; the TESS sector follows from the trigger
       <td>SVOM/GRM</td>
       <td>45183</td>
       <td><a href="circulars/GRB260711A.html">Circulars</a></td>
-    </tr>
-    <tr>
-      <td>GRB 260605A</td>
-      <td>non_fermi_grb</td>
-      <td>2026-06-05 01:04:27.850</td>
-      <td>104</td>
-      <td>yes</td>
-      <td>GCN 44849 (explicit trigger/T0, prompt instrument; reference GCN 44849)</td>
-      <td>IPN; Insight-HXMT</td>
-      <td>44849, 45031</td>
-      <td><a href="circulars/GRB260605A.html">Circulars</a></td>
     </tr>
     <tr>
       <td>GRB 260603C</td>
@@ -712,17 +690,6 @@ with FOV Status "Missing localization"; the TESS sector follows from the trigger
       <td><a href="circulars/GRB251214D.html">Circulars</a></td>
     </tr>
     <tr>
-      <td>GRB 251108C</td>
-      <td>non_fermi_grb</td>
-      <td>2025-11-08 23:08:03.415</td>
-      <td>-1</td>
-      <td>yes</td>
-      <td>GCN 42664 (explicit trigger/T0, prompt instrument; reference GCN 42664)</td>
-      <td>Konus-Wind; IPN; AstroSat-CZTI</td>
-      <td>42664, 42680, 42685</td>
-      <td><a href="circulars/GRB251108C.html">Circulars</a></td>
-    </tr>
-    <tr>
       <td>GRB 251106B</td>
       <td>non_fermi_grb</td>
       <td>2025-11-06 18:14:42.936</td>
@@ -888,17 +855,6 @@ with FOV Status "Missing localization"; the TESS sector follows from the trigger
       <td><a href="circulars/GRB250211A.html">Circulars</a></td>
     </tr>
     <tr>
-      <td>GRB 250107C</td>
-      <td>non_fermi_grb</td>
-      <td>2025-01-07 18:52:14.719</td>
-      <td>87</td>
-      <td>yes</td>
-      <td>GCN 38895 (explicit trigger/T0, prompt instrument; reference GCN 38870); spread 2 s</td>
-      <td>SVOM/GRM; Konus-Wind; IPN; CALET</td>
-      <td>38870, 38879, 38895, 38896, 39013</td>
-      <td><a href="circulars/GRB250107C.html">Circulars</a></td>
-    </tr>
-    <tr>
       <td>GRB 241219A</td>
       <td>non_fermi_grb</td>
       <td>2024-12-19 01:12:42.000</td>
@@ -941,17 +897,6 @@ with FOV Status "Missing localization"; the TESS sector follows from the trigger
       <td>SVOM/GRM</td>
       <td>38389</td>
       <td><a href="circulars/GRB241128C.html">Circulars</a></td>
-    </tr>
-    <tr>
-      <td>GRB 241128B</td>
-      <td>non_fermi_grb</td>
-      <td>2024-11-28 05:22:24.000</td>
-      <td>86</td>
-      <td>yes</td>
-      <td>GCN 38388 (explicit trigger/T0, prompt instrument; reference GCN 38388)</td>
-      <td>SVOM/GRM; IPN</td>
-      <td>38388, 38399</td>
-      <td><a href="circulars/GRB241128B.html">Circulars</a></td>
     </tr>
     <tr>
       <td>GRB 241126B</td>
@@ -1216,17 +1161,6 @@ with FOV Status "Missing localization"; the TESS sector follows from the trigger
       <td>AstroSat-CZTI</td>
       <td>35656</td>
       <td><a href="circulars/GRB240201A.html">Circulars</a></td>
-    </tr>
-    <tr>
-      <td>GRB 240124B</td>
-      <td>non_fermi_grb</td>
-      <td>2024-01-24 21:14:33.999</td>
-      <td>74</td>
-      <td>yes</td>
-      <td>GCN 35659 (explicit trigger/T0, prompt instrument; reference GCN 35659)</td>
-      <td>Konus-Wind; IPN; AstroSat-CZTI</td>
-      <td>35636, 35657, 35659</td>
-      <td><a href="circulars/GRB240124B.html">Circulars</a></td>
     </tr>
     <tr>
       <td>GRB 240118D</td>
@@ -1867,17 +1801,6 @@ with FOV Status "Missing localization"; the TESS sector follows from the trigger
       <td><a href="circulars/GRB210213B.html">Circulars</a></td>
     </tr>
     <tr>
-      <td>GRB 210212B</td>
-      <td>non_fermi_grb</td>
-      <td>2021-02-12 02:37:59.000</td>
-      <td>35</td>
-      <td>yes</td>
-      <td>GCN 29514 (explicit trigger/T0, prompt instrument; reference GCN 29514)</td>
-      <td>Konus-Wind; IPN</td>
-      <td>29511, 29512, 29513, 29514</td>
-      <td><a href="circulars/GRB210212B.html">Circulars</a></td>
-    </tr>
-    <tr>
       <td>GRB 210205B</td>
       <td>non_fermi_grb</td>
       <td>2021-02-05 14:46:09.140</td>
@@ -2195,17 +2118,6 @@ with FOV Status "Missing localization"; the TESS sector follows from the trigger
       <td>CALET</td>
       <td>25615</td>
       <td><a href="circulars/GRB190831B.html">Circulars</a></td>
-    </tr>
-    <tr>
-      <td>GRB 190704A</td>
-      <td>non_fermi_grb</td>
-      <td>2019-07-04 06:12:35.497</td>
-      <td>13</td>
-      <td>yes</td>
-      <td>GCN 25032 (explicit trigger/T0, prompt instrument; reference GCN 25032)</td>
-      <td>Konus-Wind; IPN</td>
-      <td>25024, 25032</td>
-      <td><a href="circulars/GRB190704A.html">Circulars</a></td>
     </tr>
     <tr>
       <td>GRB 190628B</td>

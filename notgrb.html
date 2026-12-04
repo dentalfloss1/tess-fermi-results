@@ -14,7 +14,7 @@
     <td>Blind Transients</td>
   </tr>
 </table>
-Last Updated: 2026-12-04 08:16:28.673 UTC.
+Last Updated: 2026-12-04 22:55:24.128 UTC.
 A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
 <h2>Fermi Triggers That Are Not GRBs</h2>
 <p>Classification comes from the current Fermi trigger catalog; no LLM classification is used.</p>
@@ -46,7 +46,7 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
     <tr>
       <td></td>
       <td>GRB260707142</td>
-      <td>0.1548</td>
+      <td>0.15480</td>
       <td>105</td>
       <td>2026-07-07 03:25:09.330</td>
       <td><a href=yr26/GRB260707142.html>details</a></td>
@@ -82,6 +82,8 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <th>CCD</th>
       <th>Column</th>
       <th>Row</th>
+      <th>Enclosed Probability</th>
+      <th>IPN CCDs</th>
       <th>Source Missions</th>
       <th>Evidence Circulars</th>
       <th>Localization Evidence</th>
@@ -109,11 +111,13 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>SVOM/VT; EP-WXT; EP-FXT; Konus-Wind; IPN; Fermi-GBM</td>
       <td>45649, 45650, 45653, 45654, 45655, 45657, 45659, 45660, 45679, 45702, 45792, 45794, 45806</td>
-      <td>optical GCN 45655: sex coordinate, optical default 1 arcsec</td>
+      <td>optical GCN 45655: sexagesimal RA/Dec, optical default 1 arcsec</td>
       <td>GCN 45794 (explicit trigger/T0, prompt instrument; reference GCN 45649); spread 1071 s</td>
-      <td></td>
+      <td>[{"type": "map", "url": "http://www.ioffe.ru/LEA/GRBs/GRB260919_T85725/IPN/", "circular": 45792}]</td>
       <td><a href="circulars/GRB260919A.html">Circulars</a></td>
       <td></td>
       <td>GRB260919992</td>
@@ -134,9 +138,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>SVOM/GRM</td>
       <td>45381</td>
-      <td>gamma GCN 45381: dec coordinate, error phrase</td>
+      <td>gamma GCN 45381: decimal RA/Dec, error phrase</td>
       <td>GCN 45381 (explicit trigger/T0, prompt instrument; reference GCN 45381)</td>
       <td></td>
       <td><a href="circulars/GRB260805D.html">Circulars</a></td>
@@ -159,9 +165,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>45096, 45108</td>
-      <td>gamma GCN 45096: dec coordinate, error phrase</td>
+      <td>gamma GCN 45096: decimal RA/Dec, error phrase</td>
       <td>GCN 45096 (explicit trigger/T0, other circular; reference GCN 45096)</td>
       <td></td>
       <td><a href="circulars/GRB260707A.html">Circulars</a></td>
@@ -184,9 +192,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>44631</td>
-      <td>gamma GCN 44631: dec coordinate, error phrase</td>
+      <td>gamma GCN 44631: decimal RA/Dec, error phrase</td>
       <td>GCN 44631 (explicit trigger/T0, other circular; reference GCN 44631)</td>
       <td></td>
       <td><a href="circulars/GRB260516A.html">Circulars</a></td>
@@ -209,9 +219,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>43987, 43995, 43998, 44047</td>
-      <td>gamma GCN 43995: dec coordinate, error phrase</td>
+      <td>gamma GCN 43995: decimal RA/Dec, error phrase</td>
       <td>GCN 43987 (explicit trigger/T0, other circular; reference GCN 43987)</td>
       <td></td>
       <td><a href="circulars/GRB260313A.html">Circulars</a></td>
@@ -234,9 +246,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>43765, 43766</td>
-      <td>gamma GCN 43765: dec coordinate, error phrase</td>
+      <td>gamma GCN 43765: decimal RA/Dec, error phrase</td>
       <td>GCN 43765 (explicit trigger/T0, other circular; reference GCN 43765)</td>
       <td></td>
       <td><a href="circulars/GRB260216A.html">Circulars</a></td>
@@ -259,9 +273,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>43274</td>
-      <td>gamma GCN 43274: dec coordinate, error phrase</td>
+      <td>gamma GCN 43274: decimal RA/Dec, error phrase</td>
       <td>GCN 43274 (explicit trigger/T0, other circular; reference GCN 43274)</td>
       <td></td>
       <td><a href="circulars/GRB251231A.html">Circulars</a></td>
@@ -284,9 +300,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>42290, 42293, 42302</td>
-      <td>bat GCN 42290: dec coordinate, error phrase</td>
+      <td>bat GCN 42290: decimal RA/Dec, error phrase</td>
       <td>GCN 42290 (explicit trigger/T0, prompt instrument; reference GCN 42290)</td>
       <td></td>
       <td><a href="circulars/GRB251015A.html">Circulars</a></td>
@@ -309,9 +327,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Swift-BAT; Swift-XRT; Swift-UVOT</td>
       <td>42263, 42265, 42287, 42288, 42289, 42305</td>
-      <td>bat GCN 42263: dec coordinate, error phrase</td>
+      <td>bat GCN 42263: decimal RA/Dec, error phrase</td>
       <td>GCN 42263 (explicit trigger/T0, prompt instrument; reference GCN 42263)</td>
       <td></td>
       <td><a href="circulars/GRB251014B.html">Circulars</a></td>
@@ -334,9 +354,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>4</td>
       <td>228.19</td>
       <td>1984.04</td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>41432</td>
-      <td>gamma GCN 41432: dec coordinate, error phrase</td>
+      <td>gamma GCN 41432: decimal RA/Dec, error phrase</td>
       <td>GCN 41432 (explicit trigger/T0, other circular; reference GCN 41432)</td>
       <td></td>
       <td><a href="circulars/GRB250820A.html">Circulars</a></td>
@@ -359,9 +381,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>41420</td>
-      <td>gamma GCN 41420: dec coordinate, error phrase</td>
+      <td>gamma GCN 41420: decimal RA/Dec, error phrase</td>
       <td>GCN 41420 (explicit trigger/T0, other circular; reference GCN 41420)</td>
       <td></td>
       <td><a href="circulars/GRB250818C.html">Circulars</a></td>
@@ -384,9 +408,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>SVOM/GRM</td>
       <td>40808</td>
-      <td>gamma GCN 40808: dec coordinate, error phrase</td>
+      <td>gamma GCN 40808: decimal RA/Dec, error phrase</td>
       <td>GCN 40808 (explicit trigger/T0, prompt instrument; reference GCN 40808)</td>
       <td></td>
       <td><a href="circulars/GRB250621B.html">Circulars</a></td>
@@ -409,9 +435,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>40728</td>
-      <td>gamma GCN 40728: dec coordinate, error phrase</td>
+      <td>gamma GCN 40728: decimal RA/Dec, error phrase</td>
       <td>GCN 40728 (explicit trigger/T0, other circular; reference GCN 40728)</td>
       <td></td>
       <td><a href="circulars/GRB250614A.html">Circulars</a></td>
@@ -434,9 +462,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>40668, 40670</td>
-      <td>gamma GCN 40668: dec coordinate, error phrase</td>
+      <td>gamma GCN 40668: decimal RA/Dec, error phrase</td>
       <td>GCN 40668 (explicit trigger/T0, other circular; reference GCN 40668)</td>
       <td></td>
       <td><a href="circulars/GRB250610A.html">Circulars</a></td>
@@ -459,9 +489,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>SVOM/GRM</td>
       <td>40655</td>
-      <td>gamma GCN 40655: dec coordinate, error phrase</td>
+      <td>gamma GCN 40655: decimal RA/Dec, error phrase</td>
       <td>GCN 40655 (explicit trigger/T0, prompt instrument; reference GCN 40655)</td>
       <td></td>
       <td><a href="circulars/GRB250608A.html">Circulars</a></td>
@@ -484,9 +516,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Swift-BAT; Swift-XRT; Swift-UVOT</td>
       <td>40613, 40615, 40616, 40618, 40619</td>
-      <td>xrt GCN 40615: dec coordinate, error phrase</td>
+      <td>xrt GCN 40615: decimal RA/Dec, error phrase</td>
       <td>GCN 40613 (explicit trigger/T0, prompt instrument; reference GCN 40613)</td>
       <td></td>
       <td><a href="circulars/GRB250603A.html">Circulars</a></td>
@@ -509,9 +543,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>40580, 40581</td>
-      <td>gamma GCN 40580: dec coordinate, error phrase</td>
+      <td>gamma GCN 40580: decimal RA/Dec, error phrase</td>
       <td>GCN 40580 (explicit trigger/T0, other circular; reference GCN 40580)</td>
       <td></td>
       <td><a href="circulars/GRB250530B.html">Circulars</a></td>
@@ -534,9 +570,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>40150</td>
-      <td>gamma GCN 40150: dec coordinate, error phrase</td>
+      <td>gamma GCN 40150: decimal RA/Dec, error phrase</td>
       <td>GCN 40150 (explicit trigger/T0, other circular; reference GCN 40150)</td>
       <td></td>
       <td><a href="circulars/GRB250416B.html">Circulars</a></td>
@@ -559,9 +597,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>40149, 40155</td>
-      <td>gamma GCN 40149: dec coordinate, error phrase</td>
+      <td>gamma GCN 40149: decimal RA/Dec, error phrase</td>
       <td>GCN 40149 (explicit trigger/T0, other circular; reference GCN 40149)</td>
       <td></td>
       <td><a href="circulars/GRB250416A.html">Circulars</a></td>
@@ -584,9 +624,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>39391</td>
-      <td>gamma GCN 39391: dec coordinate, error phrase</td>
+      <td>gamma GCN 39391: decimal RA/Dec, error phrase</td>
       <td>GCN 39391 (explicit trigger/T0, other circular; reference GCN 39391)</td>
       <td></td>
       <td><a href="circulars/GRB250220B.html">Circulars</a></td>
@@ -609,9 +651,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>39389</td>
-      <td>gamma GCN 39389: dec coordinate, error phrase</td>
+      <td>gamma GCN 39389: decimal RA/Dec, error phrase</td>
       <td>GCN 39389 (explicit trigger/T0, other circular; reference GCN 39389)</td>
       <td></td>
       <td><a href="circulars/GRB250220A.html">Circulars</a></td>
@@ -634,9 +678,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>38716, 38718</td>
-      <td>gamma GCN 38716: dec coordinate, error phrase</td>
+      <td>gamma GCN 38716: decimal RA/Dec, error phrase</td>
       <td>GCN 38716 (explicit trigger/T0, other circular; reference GCN 38716)</td>
       <td></td>
       <td><a href="circulars/GRB241229C.html">Circulars</a></td>
@@ -659,9 +705,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>38159, 38178</td>
-      <td>gamma GCN 38159: dec coordinate, error phrase</td>
+      <td>gamma GCN 38159: decimal RA/Dec, error phrase</td>
       <td>GCN 38159 (explicit trigger/T0, other circular; reference GCN 38159)</td>
       <td></td>
       <td><a href="circulars/GRB241111A.html">Circulars</a></td>
@@ -684,9 +732,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>37774, 37775</td>
-      <td>gamma GCN 37774: dec coordinate, error phrase</td>
+      <td>gamma GCN 37774: decimal RA/Dec, error phrase</td>
       <td>GCN 37774 (explicit trigger/T0, other circular; reference GCN 37774)</td>
       <td></td>
       <td><a href="circulars/GRB241011A.html">Circulars</a></td>
@@ -709,9 +759,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>37633, 37635, 37636</td>
-      <td>gamma GCN 37633: dec coordinate, error phrase</td>
+      <td>gamma GCN 37633: decimal RA/Dec, error phrase</td>
       <td>GCN 37633 (explicit trigger/T0, other circular; reference GCN 37633)</td>
       <td></td>
       <td><a href="circulars/GRB240930A.html">Circulars</a></td>
@@ -734,9 +786,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>37472</td>
-      <td>gamma GCN 37472: dec coordinate, error phrase</td>
+      <td>gamma GCN 37472: decimal RA/Dec, error phrase</td>
       <td>GCN 37472 (explicit trigger/T0, other circular; reference GCN 37472)</td>
       <td></td>
       <td><a href="circulars/GRB240912B.html">Circulars</a></td>
@@ -759,9 +813,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>37362</td>
-      <td>gamma GCN 37362: dec coordinate, error phrase</td>
+      <td>gamma GCN 37362: decimal RA/Dec, error phrase</td>
       <td>GCN 37362 (explicit trigger/T0, other circular; reference GCN 37362)</td>
       <td></td>
       <td><a href="circulars/GRB240831A.html">Circulars</a></td>
@@ -784,9 +840,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>37204</td>
-      <td>gamma GCN 37204: dec coordinate, error phrase</td>
+      <td>gamma GCN 37204: decimal RA/Dec, error phrase</td>
       <td>GCN 37204 (explicit trigger/T0, other circular; reference GCN 37204)</td>
       <td></td>
       <td><a href="circulars/GRB240820A.html">Circulars</a></td>
@@ -809,9 +867,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>37161</td>
-      <td>gamma GCN 37161: dec coordinate, error phrase</td>
+      <td>gamma GCN 37161: decimal RA/Dec, error phrase</td>
       <td>GCN 37161 (explicit trigger/T0, other circular; reference GCN 37161)</td>
       <td></td>
       <td><a href="circulars/GRB240812D.html">Circulars</a></td>
@@ -834,9 +894,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>37160</td>
-      <td>gamma GCN 37160: dec coordinate, error phrase</td>
+      <td>gamma GCN 37160: decimal RA/Dec, error phrase</td>
       <td>GCN 37160 (explicit trigger/T0, other circular; reference GCN 37160)</td>
       <td></td>
       <td><a href="circulars/GRB240812C.html">Circulars</a></td>
@@ -859,9 +921,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>37143</td>
-      <td>gamma GCN 37143: dec coordinate, error phrase</td>
+      <td>gamma GCN 37143: decimal RA/Dec, error phrase</td>
       <td>GCN 37143 (explicit trigger/T0, other circular; reference GCN 37143)</td>
       <td></td>
       <td><a href="circulars/GRB240812A.html">Circulars</a></td>
@@ -880,6 +944,8 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td>Missing localization</td>
       <td>81</td>
+      <td></td>
+      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -909,9 +975,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>36984, 36985</td>
-      <td>gamma GCN 36984: dec coordinate, error phrase</td>
+      <td>gamma GCN 36984: decimal RA/Dec, error phrase</td>
       <td>GCN 36984 (explicit trigger/T0, other circular; reference GCN 36984)</td>
       <td></td>
       <td><a href="circulars/GRB240730B.html">Circulars</a></td>
@@ -934,9 +1002,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>36914, 36916</td>
-      <td>gamma GCN 36914: dec coordinate, error phrase</td>
+      <td>gamma GCN 36914: decimal RA/Dec, error phrase</td>
       <td>GCN 36914 (explicit trigger/T0, other circular; reference GCN 36914)</td>
       <td></td>
       <td><a href="circulars/GRB240721A.html">Circulars</a></td>
@@ -959,9 +1029,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>36849</td>
-      <td>gamma GCN 36849: dec coordinate, error phrase</td>
+      <td>gamma GCN 36849: decimal RA/Dec, error phrase</td>
       <td>GCN 36849 (explicit trigger/T0, other circular; reference GCN 36849)</td>
       <td></td>
       <td><a href="circulars/GRB240711A.html">Circulars</a></td>
@@ -984,9 +1056,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>36834</td>
-      <td>gamma GCN 36834: dec coordinate, error phrase</td>
+      <td>gamma GCN 36834: decimal RA/Dec, error phrase</td>
       <td>GCN 36834 (explicit trigger/T0, other circular; reference GCN 36834)</td>
       <td></td>
       <td><a href="circulars/GRB240705A.html">Circulars</a></td>
@@ -1010,8 +1084,10 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>36779</td>
-      <td>gamma GCN 36779: dec coordinate, error phrase + systematic in quadrature</td>
+      <td>gamma GCN 36779: decimal RA/Dec, error phrase + systematic in quadrature</td>
       <td>date only (event name / first circular); no trigger time found</td>
       <td></td>
       <td><a href="circulars/GRB240628A.html">Circulars</a></td>
@@ -1028,17 +1104,19 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>-72.469</td>
       <td>48</td>
       <td></td>
-      <td>Not in FOV</td>
+      <td>IPN region</td>
       <td>80</td>
       <td></td>
       <td></td>
       <td></td>
       <td></td>
+      <td>0.00000</td>
+      <td>none (Ioffe map)</td>
       <td>IPN; AstroSat-CZTI; Fermi-GBM; NuSTAR; VZLUSAT-2</td>
       <td>36711, 36716, 36718, 36781, 37066</td>
       <td>ipn_box GCN 36781: IPN single error box: centre, half the maximum dimension</td>
       <td>GCN 36711 (prompt instrument; reference GCN 36711); spread 0 s</td>
-      <td>[{"type": "box", "ra": 350.99, "dec": -72.469, "radius_arcmin": 48.0, "circular": 36781}]</td>
+      <td>[{"type": "box", "ra": 350.99, "dec": -72.469, "radius_arcmin": 48.0, "corners": [[352.954, -73.034], [352.985, -72.971], [349.14, -71.884], [349.1, -71.947]], "min_arcmin": 3.2, "circular": 36781}, {"type": "map", "url": "http://www.ioffe.ru/LEA/GRBs/GRB240619_T85480/IPN/", "circular": 36781}]</td>
       <td><a href="circulars/GRB240619C.html">Circulars</a></td>
       <td></td>
       <td>GRB240619984</td>
@@ -1059,9 +1137,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>36619, 36622</td>
-      <td>gamma GCN 36619: dec coordinate, error phrase</td>
+      <td>gamma GCN 36619: decimal RA/Dec, error phrase</td>
       <td>GCN 36619 (explicit trigger/T0, other circular; reference GCN 36619)</td>
       <td></td>
       <td><a href="circulars/GRB240605C.html">Circulars</a></td>
@@ -1084,9 +1164,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>36465, 36470</td>
-      <td>gamma GCN 36465: dec coordinate, error phrase</td>
+      <td>gamma GCN 36465: decimal RA/Dec, error phrase</td>
       <td>GCN 36465 (explicit trigger/T0, other circular; reference GCN 36465)</td>
       <td></td>
       <td><a href="circulars/GRB240514A.html">Circulars</a></td>
@@ -1105,6 +1187,8 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td>Missing localization</td>
       <td>74</td>
+      <td></td>
+      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -1134,9 +1218,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>35464, 35468</td>
-      <td>gamma GCN 35464: dec coordinate, error phrase</td>
+      <td>gamma GCN 35464: decimal RA/Dec, error phrase</td>
       <td>GCN 35464 (explicit trigger/T0, other circular; reference GCN 35464)</td>
       <td></td>
       <td><a href="circulars/GRB240102B.html">Circulars</a></td>
@@ -1159,9 +1245,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>GECAM</td>
       <td>35325</td>
-      <td>gamma GCN 35325: dec coordinate, error phrase</td>
+      <td>gamma GCN 35325: decimal RA/Dec, error phrase</td>
       <td>GCN 35325 (explicit trigger/T0, prompt instrument; reference GCN 35325)</td>
       <td></td>
       <td><a href="circulars/GRB231212A.html">Circulars</a></td>
@@ -1180,6 +1268,8 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td>Missing localization</td>
       <td>70</td>
+      <td></td>
+      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -1209,9 +1299,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>34793, 34794</td>
-      <td>gamma GCN 34793: dec coordinate, error phrase</td>
+      <td>gamma GCN 34793: decimal RA/Dec, error phrase</td>
       <td>GCN 34793 (explicit trigger/T0, other circular; reference GCN 34793)</td>
       <td></td>
       <td><a href="circulars/GRB231003A.html">Circulars</a></td>
@@ -1230,6 +1322,8 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td>Missing localization</td>
       <td>69</td>
+      <td></td>
+      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -1259,9 +1353,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>34256</td>
-      <td>gamma GCN 34256: dec coordinate, error phrase</td>
+      <td>gamma GCN 34256: decimal RA/Dec, error phrase</td>
       <td>GCN 34256 (explicit trigger/T0, other circular; reference GCN 34256)</td>
       <td></td>
       <td><a href="circulars/GRB230725B.html">Circulars</a></td>
@@ -1284,9 +1380,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>33836, 33837</td>
-      <td>gamma GCN 33836: dec coordinate, error phrase</td>
+      <td>gamma GCN 33836: decimal RA/Dec, error phrase</td>
       <td>GCN 33836 (explicit trigger/T0, other circular; reference GCN 33836)</td>
       <td></td>
       <td><a href="circulars/GRB230520B.html">Circulars</a></td>
@@ -1305,6 +1403,8 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td>Missing localization</td>
       <td>65</td>
+      <td></td>
+      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -1334,9 +1434,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>33344, 33345</td>
-      <td>gamma GCN 33344: dec coordinate, error phrase</td>
+      <td>gamma GCN 33344: decimal RA/Dec, error phrase</td>
       <td>GCN 33344 (explicit trigger/T0, other circular; reference GCN 33344)</td>
       <td></td>
       <td><a href="circulars/GRB230218A.html">Circulars</a></td>
@@ -1359,9 +1461,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>33316</td>
-      <td>gamma GCN 33316: dec coordinate, error phrase</td>
+      <td>gamma GCN 33316: decimal RA/Dec, error phrase</td>
       <td>GCN 33316 (explicit trigger/T0, other circular; reference GCN 33316)</td>
       <td></td>
       <td><a href="circulars/GRB230211A.html">Circulars</a></td>
@@ -1384,9 +1488,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>33306, 33308</td>
-      <td>gamma GCN 33306: dec coordinate, error phrase</td>
+      <td>gamma GCN 33306: decimal RA/Dec, error phrase</td>
       <td>GCN 33306 (explicit trigger/T0, other circular; reference GCN 33306)</td>
       <td></td>
       <td><a href="circulars/GRB230209A.html">Circulars</a></td>
@@ -1409,9 +1515,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>33300</td>
-      <td>gamma GCN 33300: dec coordinate, error phrase</td>
+      <td>gamma GCN 33300: decimal RA/Dec, error phrase</td>
       <td>GCN 33300 (explicit trigger/T0, other circular; reference GCN 33300)</td>
       <td></td>
       <td><a href="circulars/GRB230208A.html">Circulars</a></td>
@@ -1434,9 +1542,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM; VZLUSAT-2</td>
       <td>33225, 33246</td>
-      <td>gamma GCN 33225: dec coordinate, error phrase</td>
+      <td>gamma GCN 33225: decimal RA/Dec, error phrase</td>
       <td>GCN 33225 (explicit trigger/T0, other circular; reference GCN 33225)</td>
       <td></td>
       <td><a href="circulars/GRB230126A.html">Circulars</a></td>
@@ -1459,9 +1569,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>32920</td>
-      <td>gamma GCN 32920: dec coordinate, error phrase</td>
+      <td>gamma GCN 32920: decimal RA/Dec, error phrase</td>
       <td>GCN 32920 (explicit trigger/T0, other circular; reference GCN 32920)</td>
       <td></td>
       <td><a href="circulars/GRB221104A.html">Circulars</a></td>
@@ -1484,9 +1596,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Swift-BAT; Fermi-GBM</td>
       <td>32726, 32798, 32810</td>
-      <td>gamma GCN 32726: dec coordinate, error phrase</td>
+      <td>gamma GCN 32726: decimal RA/Dec, error phrase</td>
       <td>GCN 32798 (explicit trigger/T0, prompt instrument; reference GCN 32798)</td>
       <td></td>
       <td><a href="circulars/GRB221013B.html">Circulars</a></td>
@@ -1509,9 +1623,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>32681</td>
-      <td>gamma GCN 32681: dec coordinate, error phrase</td>
+      <td>gamma GCN 32681: decimal RA/Dec, error phrase</td>
       <td>GCN 32681 (explicit trigger/T0, other circular; reference GCN 32681)</td>
       <td></td>
       <td><a href="circulars/GRB221011A.html">Circulars</a></td>
@@ -1534,9 +1650,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>32415</td>
-      <td>gamma GCN 32415: dec coordinate, error phrase</td>
+      <td>gamma GCN 32415: decimal RA/Dec, error phrase</td>
       <td>GCN 32415 (explicit trigger/T0, other circular; reference GCN 32415)</td>
       <td></td>
       <td><a href="circulars/GRB220719A.html">Circulars</a></td>
@@ -1559,9 +1677,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>31808</td>
-      <td>gamma GCN 31808: dec coordinate, error phrase</td>
+      <td>gamma GCN 31808: decimal RA/Dec, error phrase</td>
       <td>GCN 31808 (explicit trigger/T0, other circular; reference GCN 31808)</td>
       <td></td>
       <td><a href="circulars/GRB220331A.html">Circulars</a></td>
@@ -1584,9 +1704,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>31540</td>
-      <td>gamma GCN 31540: dec coordinate, error phrase</td>
+      <td>gamma GCN 31540: decimal RA/Dec, error phrase</td>
       <td>GCN 31540 (explicit trigger/T0, other circular; reference GCN 31540)</td>
       <td></td>
       <td><a href="circulars/GRB220201A.html">Circulars</a></td>
@@ -1609,9 +1731,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>31306, 31307</td>
-      <td>gamma GCN 31306: dec coordinate, error phrase</td>
+      <td>gamma GCN 31306: decimal RA/Dec, error phrase</td>
       <td>GCN 31306 (explicit trigger/T0, other circular; reference GCN 31306)</td>
       <td></td>
       <td><a href="circulars/GRB211225C.html">Circulars</a></td>
@@ -1630,6 +1754,8 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td>Missing localization</td>
       <td>43</td>
+      <td></td>
+      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -1659,9 +1785,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>30865, 30873</td>
-      <td>gamma GCN 30865: dec coordinate, error phrase</td>
+      <td>gamma GCN 30865: decimal RA/Dec, error phrase</td>
       <td>GCN 30865 (explicit trigger/T0, other circular; reference GCN 30865)</td>
       <td></td>
       <td><a href="circulars/GRB210923A.html">Circulars</a></td>
@@ -1684,9 +1812,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>2</td>
       <td>2075.96</td>
       <td>381.93</td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>29871, 29873</td>
-      <td>gamma GCN 29871: dec coordinate, error phrase</td>
+      <td>gamma GCN 29871: decimal RA/Dec, error phrase</td>
       <td>GCN 29871 (explicit trigger/T0, other circular; reference GCN 29871)</td>
       <td></td>
       <td><a href="circulars/GRB210421C.html">Circulars</a></td>
@@ -1709,9 +1839,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>29115</td>
-      <td>gamma GCN 29115: dec coordinate, error phrase</td>
+      <td>gamma GCN 29115: decimal RA/Dec, error phrase</td>
       <td>GCN 29115 (explicit trigger/T0, other circular; reference GCN 29115)</td>
       <td></td>
       <td><a href="circulars/GRB201222A.html">Circulars</a></td>
@@ -1734,9 +1866,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>28140, 28143</td>
-      <td>gamma GCN 28140: dec coordinate, error phrase</td>
+      <td>gamma GCN 28140: decimal RA/Dec, error phrase</td>
       <td>GCN 28140 (explicit trigger/T0, other circular; reference GCN 28140)</td>
       <td></td>
       <td><a href="circulars/GRB200718A.html">Circulars</a></td>
@@ -1759,9 +1893,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>26969, 26980</td>
-      <td>gamma GCN 26969: dec coordinate, error phrase</td>
+      <td>gamma GCN 26969: decimal RA/Dec, error phrase</td>
       <td>GCN 26969 (explicit trigger/T0, other circular; reference GCN 26969)</td>
       <td></td>
       <td><a href="circulars/GRB200203A.html">Circulars</a></td>
@@ -1784,9 +1920,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>26157, 26158, 26160, 26165, 26166</td>
-      <td>gamma GCN 26157: dec coordinate, error phrase</td>
+      <td>gamma GCN 26157: decimal RA/Dec, error phrase</td>
       <td>GCN 26157 (explicit trigger/T0, other circular; reference GCN 26157)</td>
       <td></td>
       <td><a href="circulars/GRB191104C.html">Circulars</a></td>
@@ -1809,9 +1947,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>26154, 26160</td>
-      <td>gamma GCN 26154: dec coordinate, error phrase</td>
+      <td>gamma GCN 26154: decimal RA/Dec, error phrase</td>
       <td>GCN 26154 (explicit trigger/T0, other circular; reference GCN 26154)</td>
       <td></td>
       <td><a href="circulars/GRB191104B.html">Circulars</a></td>
@@ -1834,9 +1974,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>26151</td>
-      <td>gamma GCN 26151: dec coordinate, error phrase</td>
+      <td>gamma GCN 26151: decimal RA/Dec, error phrase</td>
       <td>GCN 26151 (explicit trigger/T0, other circular; reference GCN 26151)</td>
       <td></td>
       <td><a href="circulars/GRB191104A.html">Circulars</a></td>
@@ -1859,9 +2001,11 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>Fermi-GBM</td>
       <td>24884</td>
-      <td>gamma GCN 24884: dec coordinate, error phrase</td>
+      <td>gamma GCN 24884: decimal RA/Dec, error phrase</td>
       <td>GCN 24884 (explicit trigger/T0, other circular; reference GCN 24884)</td>
       <td></td>
       <td><a href="circulars/GRB190626B.html">Circulars</a></td>

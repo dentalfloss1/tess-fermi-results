@@ -5,10 +5,8 @@ GRB 261001A,non_fermi_grb,2026-10-01 12:52:04.950,108,yes,"GCN 45817 (explicit t
 GRB 260806A,non_fermi_grb,2026-08-06 07:27:00.088,106,yes,"GCN 45348 (explicit trigger/T0, prompt instrument; reference GCN 45348)",CALET; Glowbug,"45348, 45357"
 GRB 260805C,non_fermi_grb,2026-08-05 07:27:39.496,106,yes,"GCN 45292 (explicit trigger/T0, prompt instrument; reference GCN 45292)",CALET; Glowbug,"45292, 45346"
 GRB 260731A,non_fermi_grb,2026-07-31 23:58:21.203,106,yes,GCN 45267 (prompt instrument; reference GCN 45267); spread 1 s,AstroSat-CZTI,45267
-GRB 260730B,non_fermi_grb,2026-07-30 13:13:49.456,106,yes,"GCN 45293 (explicit trigger/T0, prompt instrument; reference GCN 45293)",IPN; AstroSat-CZTI; CALET; Glowbug; NuSTAR,"45262, 45265, 45284, 45293, 46045"
 GRB 260721A,non_fermi_grb,2026-07-21 01:17:00.710,106,yes,"GCN 45196 (explicit trigger/T0, prompt instrument; reference GCN 45196)",Konus-Wind; NuSTAR,"45192, 45196"
 GRB 260711A,non_fermi_grb,2026-07-11 06:05:23.000,105,yes,"GCN 45183 (explicit trigger/T0, prompt instrument; reference GCN 45183)",SVOM/GRM,45183
-GRB 260605A,non_fermi_grb,2026-06-05 01:04:27.850,104,yes,"GCN 44849 (explicit trigger/T0, prompt instrument; reference GCN 44849)",IPN; Insight-HXMT,"44849, 45031"
 GRB 260603C,non_fermi_grb,2026-06-03 20:22:40.200,104,yes,GCN 44933 (prompt instrument; reference GCN 44933); spread 0 s,AstroSat-CZTI,44933
 GRB 260530B,non_fermi_grb,2026-05-30 06:00:05.600,104,yes,"GCN 44742 (explicit trigger/T0, prompt instrument; reference GCN 44742)",SVOM/GRM,44742
 GRB 260519C,non_fermi_grb,2026-05-19 13:45:36.443,104,yes,"GCN 44677 (explicit trigger/T0, prompt instrument; reference GCN 44677); spread 2 s",SVOM/GRM; Konus-Wind; NuSTAR,"44672, 44677, 44688"
@@ -25,7 +23,6 @@ GRB 260304A,non_fermi_grb,2026-03-04 07:24:53.608,101,yes,"GCN 43918 (explicit t
 GRB 260210A,non_fermi_grb,2026-02-10 11:27:33.624,100,yes,"GCN 43689 (explicit trigger/T0, prompt instrument; reference GCN 43689); spread 4 s",SVOM/GRM; AstroSat-CZTI; Glowbug,"43686, 43689, 43714"
 GRB 260209B,non_fermi_grb,2026-02-09 18:24:33.996,100,yes,"GCN 43703 (explicit trigger/T0, prompt instrument; reference GCN 43703)",Konus-Wind,43703
 GRB 251214D,non_fermi_grb,2025-12-14 21:24:17.950,98,yes,"GCN 43121 (explicit trigger/T0, prompt instrument; reference GCN 43121)",AstroSat-CZTI; GECAM,"43109, 43121"
-GRB 251108C,non_fermi_grb,2025-11-08 23:08:03.415,-1,yes,"GCN 42664 (explicit trigger/T0, prompt instrument; reference GCN 42664)",Konus-Wind; IPN; AstroSat-CZTI,"42664, 42680, 42685"
 GRB 251106B,non_fermi_grb,2025-11-06 18:14:42.936,97,yes,"GCN 42649 (explicit trigger/T0, prompt instrument; reference GCN 42612); spread 1 s",SVOM/GRM; Glowbug; Insight-HXMT,"42612, 42633, 42649"
 GRB 202510,non_fermi_grb,2025-10-14 02:43:16.014,97,no (no trigger time stated),date only (event name / first circular); no trigger time found,,42240
 GRB 250922C,non_fermi_grb,2025-09-22 19:53:50.450,97,yes,GCN 41950 (prompt instrument; reference GCN 41950); spread 0 s,AstroSat-CZTI,41950
@@ -41,12 +38,10 @@ GRB 250402B,non_fermi_grb,2025-04-02 09:13:57.650,90,yes,GCN 40016 (prompt instr
 GRB 202503,non_fermi_grb,2025-03-31 12:21:20.919,90,no (no trigger time stated),date only (event name / first circular); no trigger time found,,39969
 GRB 250313B,non_fermi_grb,2025-03-13 17:52:11.100,90,yes,"GCN 39717 (explicit trigger/T0, prompt instrument; reference GCN 39717)",SVOM/GRM,39717
 GRB 250211A,non_fermi_grb,2025-02-11 00:00:00.000,88,no (no trigger time stated),date only (event name / first circular); no trigger time found,,"39296, 39299"
-GRB 250107C,non_fermi_grb,2025-01-07 18:52:14.719,87,yes,"GCN 38895 (explicit trigger/T0, prompt instrument; reference GCN 38870); spread 2 s",SVOM/GRM; Konus-Wind; IPN; CALET,"38870, 38879, 38895, 38896, 39013"
 GRB 241219A,non_fermi_grb,2024-12-19 01:12:42.000,87,yes,"GCN 38662 (explicit trigger/T0, prompt instrument; reference GCN 38662)",SVOM/GRM,38662
 GRB 241214A,non_fermi_grb,2024-12-14 03:24:32.900,86,yes,"GCN 38578 (explicit trigger/T0, prompt instrument; reference GCN 38578)",Swift-BAT; SVOM/GRM; GRBAlpha,"38578, 38582, 38591"
 GRB 241206C,non_fermi_grb,2024-12-06 10:03:43.800,86,yes,"GCN 38455 (explicit trigger/T0, prompt instrument; reference GCN 38455)",SVOM/GRM; GRBAlpha,"38455, 38533"
 GRB 241128C,non_fermi_grb,2024-11-28 18:07:23.050,86,yes,"GCN 38389 (explicit trigger/T0, prompt instrument; reference GCN 38389)",SVOM/GRM,38389
-GRB 241128B,non_fermi_grb,2024-11-28 05:22:24.000,86,yes,"GCN 38388 (explicit trigger/T0, prompt instrument; reference GCN 38388)",SVOM/GRM; IPN,"38388, 38399"
 GRB 241126B,non_fermi_grb,2024-11-26 17:58:15.000,86,yes,"GCN 38343 (explicit trigger/T0, prompt instrument; reference GCN 38343)",SVOM/GRM,38343
 GRB 241126A,non_fermi_grb,2024-11-26 05:04:16.000,86,yes,"GCN 38342 (explicit trigger/T0, prompt instrument; reference GCN 38342)",SVOM/GRM,38342
 GRB 241004A,non_fermi_grb,2024-10-04 10:14:32.000,84,yes,"GCN 37716 (explicit trigger/T0, prompt instrument; reference GCN 37716)",SVOM/GRM,37716
@@ -71,7 +66,6 @@ GRB 240402C,non_fermi_grb,2024-04-02 05:29:43.544,77,yes,"GCN 36038 (explicit tr
 GRB 240324A,non_fermi_grb,2024-03-24 03:35:13.390,76,yes,GCN 36001 (prompt instrument; reference GCN 36001); spread 1 s,AstroSat-CZTI,36001
 GRB 240315B,non_fermi_grb,2024-03-15 21:46:05.500,76,yes,GCN 35946 (prompt instrument; reference GCN 35946),AstroSat-CZTI,35946
 GRB 240201A,non_fermi_grb,2024-02-01 18:33:32.500,75,yes,GCN 35656 (prompt instrument; reference GCN 35656),AstroSat-CZTI,35656
-GRB 240124B,non_fermi_grb,2024-01-24 21:14:33.999,74,yes,"GCN 35659 (explicit trigger/T0, prompt instrument; reference GCN 35659)",Konus-Wind; IPN; AstroSat-CZTI,"35636, 35657, 35659"
 GRB 240118D,non_fermi_grb,2024-01-18 07:48:13.550,74,yes,GCN 35575 (prompt instrument; reference GCN 35575),AstroSat-CZTI,35575
 GRB 240110A,non_fermi_grb,2024-01-10 14:53:30.070,74,yes,GCN 35518 (prompt instrument; reference GCN 35518),AstroSat-CZTI,35518
 GRB 240108A,non_fermi_grb,2024-01-08 19:18:29.488,74,yes,"GCN 35516 (explicit trigger/T0, prompt instrument; reference GCN 35516)",Glowbug,35516
@@ -130,7 +124,6 @@ GRB 210607C,non_fermi_grb,2021-06-07 21:39:20.720,39,yes,"GCN 30202 (explicit tr
 GRB 210607B,non_fermi_grb,2021-06-07 18:37:17.800,39,yes,"GCN 30159 (explicit trigger/T0, prompt instrument; reference GCN 30159)",Insight-HXMT,30159
 GRB 210507.443,non_fermi_grb,2021-05-07 00:00:00.000,38,no (no trigger time stated),date only (event name / first circular); no trigger time found,,29957
 GRB 210213B,non_fermi_grb,2021-02-13 06:52:27.180,35,yes,"GCN 29509 (explicit trigger/T0, prompt instrument; reference GCN 29509)",Insight-HXMT,29509
-GRB 210212B,non_fermi_grb,2021-02-12 02:37:59.000,35,yes,"GCN 29514 (explicit trigger/T0, prompt instrument; reference GCN 29514)",Konus-Wind; IPN,"29511, 29512, 29513, 29514"
 GRB 210205B,non_fermi_grb,2021-02-05 14:46:09.140,34,yes,"GCN 29404 (explicit trigger/T0, prompt instrument; reference GCN 29404)",AGILE,29404
 GRB 210129A,non_fermi_grb,2021-01-29 21:48:56.900,34,yes,"GCN 29376 (explicit trigger/T0, prompt instrument; reference GCN 29376)",Insight-HXMT,29376
 GRB 210116A,non_fermi_grb,2021-01-16 05:53:37.500,34,yes,GCN 29342 (prompt instrument; reference GCN 29342),AstroSat-CZTI,29342
@@ -160,7 +153,6 @@ GRB 191031E,non_fermi_grb,2019-10-31 07:39:03.000,17,yes,"GCN 26148 (explicit tr
 GRB 191026B,non_fermi_grb,2019-10-26 10:15:24.000,17,yes,GCN 26077 (prompt instrument; reference GCN 26077),AstroSat-CZTI,26077
 GRB 190928C,non_fermi_grb,2019-09-28 00:00:00.000,16,no (no trigger time stated),date only (event name / first circular); no trigger time found,AstroSat-CZTI,25746
 GRB 190831B,non_fermi_grb,2019-08-31 06:30:28.620,15,yes,"GCN 25615 (explicit trigger/T0, prompt instrument; reference GCN 25615)",CALET,25615
-GRB 190704A,non_fermi_grb,2019-07-04 06:12:35.497,13,yes,"GCN 25032 (explicit trigger/T0, prompt instrument; reference GCN 25032)",Konus-Wind; IPN,"25024, 25032"
 GRB 190628B,non_fermi_grb,2019-06-28 04:23:39.000,13,yes,GCN 24972 (prompt instrument; reference GCN 24972),AstroSat-CZTI,24972
 GRB 190615B,non_fermi_grb,2019-06-15 14:42:22.000,12,yes,"GCN 24843 (explicit trigger/T0, prompt instrument; reference GCN 24843)",AstroSat-CZTI; Insight-HXMT,"24843, 24870"
 GRB 190605B,non_fermi_grb,2019-06-05 02:39:08.000,12,yes,"GCN 24760 (explicit trigger/T0, prompt instrument; reference GCN 24760)",Insight-HXMT,24760
