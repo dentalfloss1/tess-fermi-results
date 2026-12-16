@@ -1,0 +1,20 @@
+# name,status : shown in the Candidates column (status <= 32 characters, no commas).
+# Bursts in the TESS field with no TESS images at T0.
+GRB260115741,data gap
+GRB250527582,data gap
+GRB250319214,data gap
+GRB250319203,data gap
+GRB240502600,data gap
+GRB240430806,data gap
+GRB240428627,data gap
+GRB230511548,data gap
+GRB230225460,data gap
+GRB221013029,data gap
+GRB240411073,data gap
+GRB240425015,data gap
+GRB240501455,data gap
+GRB240408043,data gap
+GRB240205852,data gap
+GRB240407042,data gap
+GRB230503847,data gap
+GRB240502906,data gap
