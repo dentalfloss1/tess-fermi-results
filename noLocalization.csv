@@ -148,11 +148,3 @@ GRB 190122B,non_fermi_grb,2019-01-22 16:57:02.500,7,yes,GCN 23791 (prompt instru
 GRB 190121A,non_fermi_grb,2019-01-21 12:55:17.284,7,yes,"GCN 23779 (explicit trigger/T0, prompt instrument; reference GCN 23779)",CALET,23779
 GRB 181018A,non_fermi_grb,2018-10-18 06:07:25.000,-1,yes,"GCN 23355 (explicit trigger/T0, prompt instrument; reference GCN 23355)",Insight-HXMT,23355
 GRB 181017A,non_fermi_grb,2018-10-17 10:41:58.000,3,yes,"GCN 23354 (explicit trigger/T0, prompt instrument; reference GCN 23354)",Insight-HXMT,23354
-EP261122,ep_only,2026-11-22 06:12:36.000,110,yes,manual: GCN 46332 (COLIBRI obs 08:58:23 UTC minus 2.763 h; matches EP261122.258),,46332
-EP260526,ep_only,2026-05-26 09:42:36.000,104,yes,manual: GCN 44710 (COLIBRI obs 2026-05-27 05:30 UTC minus 19.79 h; matches EP260526.405),,44710
-EP260324a,ep_only,2026-03-24 07:04:20.000,101,yes,"GCN 44120 (explicit trigger/T0, other circular; reference GCN 44120)",,"44120, 44128, 44156, 44194, 44196, 44216, 44327"
-EP251214,ep_only,2025-12-14 07:20:22.806,98,yes,manual: GCN 43090 (COLIBRI obs 08:18:20.806 UTC minus 3478 s; matches EP251214.305),,43090
-EP251027,ep_only,2025-10-27 03:29:00.000,97,yes,manual: GCN 42485 (COLIBRI obs 07:47 UTC minus 4.3 h; matches EP251027.145),,42485
-EP250807,ep_only,2025-08-07 23:30:51.600,95,yes,manual: GCN 41276 (GOTO obs 2025-08-08 00:14:45 UT minus 43.89 min; matches EP 250807.979),,41276
-EP250317b,ep_only,2025-03-17 08:39:27.930,90,yes,GCN 39759 (other circular; reference GCN 39759),,39759
-EP241111a,ep_only,2024-11-11 07:31:37.950,85,yes,manual: GCN 45962 (explicit T0 from EP catalog quoted in SVOM/GRM upper-limit circular),SVOM/GRM,45962
