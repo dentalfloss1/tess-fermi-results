@@ -1,7 +1,7 @@
 <html>
 <head>
 <link rel="stylesheet" href="site.css" data-site-style>
-<title>Fermi Triggers That Are Not GRBs</title>
+<title>Events That Are Not GRBs</title>
 </head>
 <body bgcolor="#ffffff">
 <table border="1">
@@ -14,58 +14,161 @@
     <td>Blind Transients</td>
   </tr>
 </table>
-Last Updated: 2026-12-16 08:15:37.132 UTC.
+Last Updated: 2026-12-16 22:17:05.202 UTC.
 A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
-<h2>Fermi Triggers That Are Not GRBs</h2>
-<p>Classification comes from the current Fermi trigger catalog; no LLM classification is used.</p>
-<h3>Fermi-page triggers reclassified as another type</h3>
+<h2>Events That Are Not GRBs</h2>
+<p>Non-GRB events (SGRs, magnetar flares, XRBs/Galactic transients, uncertain/retracted alerts, etc.)
+from both the Fermi trigger catalog and GCN circulars, separated by TESS visibility and localization type.
+Terrestrial, particle, and solar triggers (TGF, LOCLPAR, DISTPAR, SFLARE) are listed separately at the bottom.</p>
+<h3>In FOV — Well-localized (arcminute precision)</h3>
+<p>No events in this category.</p>
+<h3>In FOV — IPN region (enclosed probability &gt; 0.55%)</h3>
+<p>No events in this category.</p>
+<h3>In FOV — GBM / coarse region</h3>
+<p>No events in this category.</p>
+<h3>Missing Localization</h3>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
-      <th>GCN Name</th>
-      <th>Fermi Name</th>
-      <th>Enclosed Probability</th>
-      <th>TESS Sector</th>
-      <th>Trigger</th>
-      <th>Details</th>
+      <th>Name</th>
+      <th>Aliases</th>
+      <th>Trigger Date</th>
       <th>RA</th>
-      <th>Declination</th>
-      <th>Error Radius (arcmin)</th>
-      <th>Localization Source</th>
-      <th>Alt. Local. Cam</th>
-      <th>Alt. Local. CCD</th>
-      <th>Alt. Local. Col</th>
-      <th>Alt. Local. Row</th>
-      <th>LC</th>
-      <th>Result</th>
+      <th>Dec.</th>
+      <th>Localization (arcmin)</th>
+      <th>Redshift</th>
+      <th>FOV Status</th>
+      <th>TESS Sector</th>
+      <th>Cam</th>
+      <th>CCD</th>
+      <th>Column</th>
+      <th>Row</th>
+      <th>Enclosed Probability</th>
+      <th>IPN CCDs</th>
+      <th>Source Missions</th>
+      <th>Evidence Circulars</th>
+      <th>Localization Evidence</th>
+      <th>Time Source</th>
+      <th>IPN Regions</th>
+      <th>Circulars</th>
+      <th>Candidates</th>
+      <th>Fermi Trigger</th>
       <th>Catalog Name</th>
       <th>Trigger Type</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td>GRB 250211A</td>
+      <td>GRB 250211A, sb25021103</td>
+      <td>2025-02-11 17:50:32.000</td>
       <td></td>
-      <td>GRB260707142</td>
-      <td>0.15480</td>
-      <td>105</td>
-      <td>2026-07-07 03:25:09.330</td>
-      <td><a href=yr26/GRB260707142.html>details</a></td>
-      <td>235.5333</td>
-      <td>58.9167</td>
-      <td>1381.002</td>
-      <td>Fermi, GBM</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
       <td></td>
-      <td>unexamined</td>
-      <td>TGF260707142</td>
-      <td>TGF</td>
+      <td></td>
+      <td></td>
+      <td>Missing localization</td>
+      <td>88</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>39296, 39299</td>
+      <td>no localization published</td>
+      <td>manual: GCN 39299 (SVOM/ECLAIRs trigger sb25021103)</td>
+      <td></td>
+      <td><a href="circulars/GRB250211A.html">Circulars</a></td>
+      <td></td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>manual: GCN 39299 (SVOM trigger sb25021103 retracted: not a GRB (likely Galactic transient))</td>
+    </tr>
+    <tr>
+      <td>GRB 221204.45</td>
+      <td>GRB 221204.45</td>
+      <td>2022-12-04 10:45:05.000</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Missing localization</td>
+      <td>59</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>33018, 33020</td>
+      <td>no localization published</td>
+      <td>manual: GCN 33018 (Swift trigger 1143281 (MASTER obs 10:49:47 UT minus 282 s))</td>
+      <td></td>
+      <td><a href="circulars/GRB221204.45.html">Circulars</a></td>
+      <td></td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>manual: GCN 33025 (Swift/BAT trigger #1143281 retracted: not a GRB)</td>
+    </tr>
+    <tr>
+      <td>GRB 211008A</td>
+      <td>GRB 211008A</td>
+      <td>2021-10-08 00:00:00.000</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Missing localization</td>
+      <td>43</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>30926</td>
+      <td>no localization published</td>
+      <td>date only (event name / first circular); no trigger time found</td>
+      <td></td>
+      <td><a href="circulars/GRB211008A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB211008665</td>
+      <td>SGR211008665</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 200801C</td>
+      <td>GRB 200801C</td>
+      <td>2020-08-01 20:11:47.400</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Missing localization</td>
+      <td>28</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>28189</td>
+      <td>no localization published</td>
+      <td>manual: GCN 28189 (Swift trigger (BOOTES-2 obs 20:13:18.40 UT minus 91 s))</td>
+      <td></td>
+      <td><a href="circulars/GRB200801C.html">Circulars</a></td>
+      <td></td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>manual: GCN 28187 (Swift trigger: likely flare from magnetar AX J1846.4-0258)</td>
     </tr>
   </tbody>
 </table>
-<h3>Circular-reported events matched to a non-GRB Fermi trigger</h3>
+<h3>Not in FOV</h3>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -152,33 +255,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>SGR</td>
     </tr>
     <tr>
-      <td>GRB 260707A</td>
-      <td>GRB 260707A</td>
-      <td>2026-07-07 03:25:09.000</td>
-      <td>283.4</td>
-      <td>-54.7</td>
-      <td>798</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>105</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>45096, 45108</td>
-      <td>gamma GCN 45096: decimal RA/Dec, error phrase</td>
-      <td>GCN 45096 (explicit trigger/T0, other circular; reference GCN 45096)</td>
-      <td></td>
-      <td><a href="circulars/GRB260707A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB260707142</td>
-      <td>TGF260707142</td>
-      <td>TGF</td>
-    </tr>
-    <tr>
       <td>GRB 260516A</td>
       <td>GRB 260516A</td>
       <td>2026-05-16 02:50:48.000</td>
@@ -231,6 +307,553 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>GRB260313500</td>
       <td>UNCERT26031350</td>
       <td>UNCERT</td>
+    </tr>
+    <tr>
+      <td>GRB 250621B</td>
+      <td>GRB 250621B</td>
+      <td>2025-06-21 09:13:47.100</td>
+      <td>273.9</td>
+      <td>-24.8</td>
+      <td>174</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>93</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>SVOM/GRM</td>
+      <td>40808</td>
+      <td>gamma GCN 40808: decimal RA/Dec, error phrase</td>
+      <td>GCN 40808 (explicit trigger/T0, prompt instrument; reference GCN 40808)</td>
+      <td></td>
+      <td><a href="circulars/GRB250621B.html">Circulars</a></td>
+      <td></td>
+      <td>GRB250621385</td>
+      <td>SGR250621385</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 250608A</td>
+      <td>GRB 250608A</td>
+      <td>2025-06-08 10:43:55.350</td>
+      <td>268.6</td>
+      <td>-23</td>
+      <td>132</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>93</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>SVOM/GRM</td>
+      <td>40655</td>
+      <td>gamma GCN 40655: decimal RA/Dec, error phrase</td>
+      <td>GCN 40655 (explicit trigger/T0, prompt instrument; reference GCN 40655)</td>
+      <td></td>
+      <td><a href="circulars/GRB250608A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB250608447</td>
+      <td>SGR18062506084</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 240711A</td>
+      <td>GRB 240711A</td>
+      <td>2024-07-11 17:51:10.000</td>
+      <td>264.9</td>
+      <td>-77.5</td>
+      <td>1362</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>80</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>36849</td>
+      <td>gamma GCN 36849: decimal RA/Dec, error phrase</td>
+      <td>GCN 36849 (explicit trigger/T0, other circular; reference GCN 36849)</td>
+      <td></td>
+      <td><a href="circulars/GRB240711A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB240711744</td>
+      <td>UNCERT24071174</td>
+      <td>UNCERT</td>
+    </tr>
+    <tr>
+      <td>GRB 240619C</td>
+      <td>GRB 240619C</td>
+      <td>2024-06-19 23:44:51.500</td>
+      <td>350.99</td>
+      <td>-72.469</td>
+      <td>48</td>
+      <td></td>
+      <td>IPN region</td>
+      <td>80</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>0.00000</td>
+      <td>none (Ioffe map)</td>
+      <td>IPN; AstroSat-CZTI; Fermi-GBM; NuSTAR; VZLUSAT-2</td>
+      <td>36711, 36716, 36718, 36781, 37066</td>
+      <td>ipn_box GCN 36781: IPN single error box: centre, half the maximum dimension</td>
+      <td>GCN 36711 (prompt instrument; reference GCN 36711); spread 0 s</td>
+      <td>[{"type": "box", "ra": 350.99, "dec": -72.469, "radius_arcmin": 48.0, "corners": [[352.954, -73.034], [352.985, -72.971], [349.14, -71.884], [349.1, -71.947]], "min_arcmin": 3.2, "circular": 36781}, {"type": "map", "url": "http://www.ioffe.ru/LEA/GRBs/GRB240619_T85480/IPN/", "circular": 36781}]</td>
+      <td><a href="circulars/GRB240619C.html">Circulars</a></td>
+      <td></td>
+      <td>GRB240619984</td>
+      <td>UNCERT24061998</td>
+      <td>UNCERT</td>
+    </tr>
+    <tr>
+      <td>GRB 230218A</td>
+      <td>GRB 230218A</td>
+      <td>2023-02-18 15:46:27.000</td>
+      <td>39.6</td>
+      <td>55.1</td>
+      <td>960</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>62</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>33344, 33345</td>
+      <td>gamma GCN 33344: decimal RA/Dec, error phrase</td>
+      <td>GCN 33344 (explicit trigger/T0, other circular; reference GCN 33344)</td>
+      <td></td>
+      <td><a href="circulars/GRB230218A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB230218657</td>
+      <td>TRANSNT2302186</td>
+      <td>TRANSNT</td>
+    </tr>
+    <tr>
+      <td>GRB 230211A</td>
+      <td>GRB 230211A</td>
+      <td>2023-02-11 17:36:11.000</td>
+      <td>59.2</td>
+      <td>51.7</td>
+      <td>876</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>61</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>33316</td>
+      <td>gamma GCN 33316: decimal RA/Dec, error phrase</td>
+      <td>GCN 33316 (explicit trigger/T0, other circular; reference GCN 33316)</td>
+      <td></td>
+      <td><a href="circulars/GRB230211A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB230211733</td>
+      <td>TRANSNT2302117</td>
+      <td>TRANSNT</td>
+    </tr>
+    <tr>
+      <td>GRB 230208A</td>
+      <td>GRB 230208A</td>
+      <td>2023-02-08 09:10:08.000</td>
+      <td>81</td>
+      <td>54.7</td>
+      <td>1602</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>61</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>33300</td>
+      <td>gamma GCN 33300: decimal RA/Dec, error phrase</td>
+      <td>GCN 33300 (explicit trigger/T0, other circular; reference GCN 33300)</td>
+      <td></td>
+      <td><a href="circulars/GRB230208A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB230208382</td>
+      <td>TRANSNT2302083</td>
+      <td>TRANSNT</td>
+    </tr>
+    <tr>
+      <td>GRB 230126A</td>
+      <td>GRB 230126A</td>
+      <td>2023-01-26 18:20:44.000</td>
+      <td>96.9</td>
+      <td>-27</td>
+      <td>708</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>61</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM; VZLUSAT-2</td>
+      <td>33225, 33246</td>
+      <td>gamma GCN 33225: decimal RA/Dec, error phrase</td>
+      <td>GCN 33225 (explicit trigger/T0, other circular; reference GCN 33225)</td>
+      <td></td>
+      <td><a href="circulars/GRB230126A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB230126764</td>
+      <td>TRANSNT2301267</td>
+      <td>TRANSNT</td>
+    </tr>
+    <tr>
+      <td>GRB 221104A</td>
+      <td>GRB 221104A</td>
+      <td>2022-11-04 11:19:44.360</td>
+      <td>180.2</td>
+      <td>-22.7</td>
+      <td>702</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>58</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>32920</td>
+      <td>gamma GCN 32920: decimal RA/Dec, error phrase</td>
+      <td>GCN 32920 (explicit trigger/T0, other circular; reference GCN 32920)</td>
+      <td></td>
+      <td><a href="circulars/GRB221104A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB221104472</td>
+      <td>UNCERT22110447</td>
+      <td>UNCERT</td>
+    </tr>
+    <tr>
+      <td>GRB 221013B</td>
+      <td>GRB 221013B</td>
+      <td>2022-10-13 02:23:28.000</td>
+      <td>220.8</td>
+      <td>-36.3</td>
+      <td>876</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>57</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Swift-BAT; Fermi-GBM</td>
+      <td>32726, 32798, 32810</td>
+      <td>gamma GCN 32726: decimal RA/Dec, error phrase</td>
+      <td>GCN 32798 (explicit trigger/T0, prompt instrument; reference GCN 32798)</td>
+      <td></td>
+      <td><a href="circulars/GRB221013B.html">Circulars</a></td>
+      <td></td>
+      <td>GRB221013100</td>
+      <td>UNCERT22101310</td>
+      <td>UNCERT</td>
+    </tr>
+    <tr>
+      <td>GRB 211225C</td>
+      <td>GRB 211225C</td>
+      <td>2021-12-25 18:14:04.000</td>
+      <td>339.9</td>
+      <td>-59</td>
+      <td>2160</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>46</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>31306, 31307</td>
+      <td>gamma GCN 31306: decimal RA/Dec, error phrase</td>
+      <td>GCN 31306 (explicit trigger/T0, other circular; reference GCN 31306)</td>
+      <td></td>
+      <td><a href="circulars/GRB211225C.html">Circulars</a></td>
+      <td></td>
+      <td>GRB211225760</td>
+      <td>UNCERT21122576</td>
+      <td>UNCERT</td>
+    </tr>
+    <tr>
+      <td>GRB 201222A</td>
+      <td>GRB 201222A</td>
+      <td>2020-12-22 00:12:18.000</td>
+      <td>215.7</td>
+      <td>13.5</td>
+      <td>486</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>33</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>29115</td>
+      <td>gamma GCN 29115: decimal RA/Dec, error phrase</td>
+      <td>GCN 29115 (explicit trigger/T0, other circular; reference GCN 29115)</td>
+      <td></td>
+      <td><a href="circulars/GRB201222A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB201222009</td>
+      <td>UNCERT20122200</td>
+      <td>UNCERT</td>
+    </tr>
+    <tr>
+      <td>GRB 200718A</td>
+      <td>GRB 200718A</td>
+      <td>2020-07-18 14:50:52.000</td>
+      <td>295.1</td>
+      <td>-3.9</td>
+      <td>978</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>27</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>28140, 28143</td>
+      <td>gamma GCN 28140: decimal RA/Dec, error phrase</td>
+      <td>GCN 28140 (explicit trigger/T0, other circular; reference GCN 28140)</td>
+      <td></td>
+      <td><a href="circulars/GRB200718A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB200718619</td>
+      <td>SGR200718619</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 200203A</td>
+      <td>GRB 200203A</td>
+      <td>2020-02-03 03:44:03.000</td>
+      <td>273.7</td>
+      <td>3.2</td>
+      <td>1440</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>21</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>26969, 26980</td>
+      <td>gamma GCN 26969: decimal RA/Dec, error phrase</td>
+      <td>GCN 26969 (explicit trigger/T0, other circular; reference GCN 26969)</td>
+      <td></td>
+      <td><a href="circulars/GRB200203A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB200203156</td>
+      <td>SGR200203156</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 191104C</td>
+      <td>GRB 191104C</td>
+      <td>2019-11-04 10:44:26.000</td>
+      <td>289.4</td>
+      <td>22.7</td>
+      <td>150</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>18</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>26157, 26158, 26160, 26165, 26166</td>
+      <td>gamma GCN 26157: decimal RA/Dec, error phrase</td>
+      <td>GCN 26157 (explicit trigger/T0, other circular; reference GCN 26157)</td>
+      <td></td>
+      <td><a href="circulars/GRB191104C.html">Circulars</a></td>
+      <td></td>
+      <td>GRB191104448, GRB191104854</td>
+      <td>SGR191104448, SGR191104854</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 191104B</td>
+      <td>GRB 191104B</td>
+      <td>2019-11-04 09:17:53.000</td>
+      <td>294.3</td>
+      <td>18.9</td>
+      <td>408</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>18</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>26154, 26160</td>
+      <td>gamma GCN 26154: decimal RA/Dec, error phrase</td>
+      <td>GCN 26154 (explicit trigger/T0, other circular; reference GCN 26154)</td>
+      <td></td>
+      <td><a href="circulars/GRB191104B.html">Circulars</a></td>
+      <td></td>
+      <td>GRB191104387</td>
+      <td>SGR191104387</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 191104A</td>
+      <td>GRB 191104A</td>
+      <td>2019-11-04 02:53:31.000</td>
+      <td>271.2</td>
+      <td>18.7</td>
+      <td>1050</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>18</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>26151</td>
+      <td>gamma GCN 26151: decimal RA/Dec, error phrase</td>
+      <td>GCN 26151 (explicit trigger/T0, other circular; reference GCN 26151)</td>
+      <td></td>
+      <td><a href="circulars/GRB191104A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB191104120</td>
+      <td>SGR191104120</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 190626B</td>
+      <td>GRB 190626B</td>
+      <td>2019-06-26 12:36:48.000</td>
+      <td>188</td>
+      <td>38.8</td>
+      <td>1530</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>13</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>24884</td>
+      <td>gamma GCN 24884: decimal RA/Dec, error phrase</td>
+      <td>GCN 24884 (explicit trigger/T0, other circular; reference GCN 24884)</td>
+      <td></td>
+      <td><a href="circulars/GRB190626B.html">Circulars</a></td>
+      <td></td>
+      <td>GRB190626526</td>
+      <td>UNCERT19062652</td>
+      <td>UNCERT</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Terrestrial, Particle &amp; Solar Triggers (TGF, LOCLPAR, DISTPAR, SFLARE)</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Name</th>
+      <th>Aliases</th>
+      <th>Trigger Date</th>
+      <th>RA</th>
+      <th>Dec.</th>
+      <th>Localization (arcmin)</th>
+      <th>Redshift</th>
+      <th>FOV Status</th>
+      <th>TESS Sector</th>
+      <th>Cam</th>
+      <th>CCD</th>
+      <th>Column</th>
+      <th>Row</th>
+      <th>Enclosed Probability</th>
+      <th>IPN CCDs</th>
+      <th>Source Missions</th>
+      <th>Evidence Circulars</th>
+      <th>Localization Evidence</th>
+      <th>Time Source</th>
+      <th>IPN Regions</th>
+      <th>Circulars</th>
+      <th>Candidates</th>
+      <th>Fermi Trigger</th>
+      <th>Catalog Name</th>
+      <th>Trigger Type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GRB 260707A</td>
+      <td>GRB 260707A</td>
+      <td>2026-07-07 03:25:09.000</td>
+      <td>283.4</td>
+      <td>-54.7</td>
+      <td>798</td>
+      <td></td>
+      <td>In FOV</td>
+      <td>105</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>0.15480</td>
+      <td></td>
+      <td>Fermi-GBM</td>
+      <td>45096, 45108</td>
+      <td>gamma GCN 45096: decimal RA/Dec, error phrase</td>
+      <td>GCN 45096 (explicit trigger/T0, other circular; reference GCN 45096)</td>
+      <td></td>
+      <td><a href="circulars/GRB260707A.html">Circulars</a> <a href=yr26/GRB260707142.html>details</a></td>
+      <td></td>
+      <td>GRB260707142</td>
+      <td>TGF260707142</td>
+      <td>TGF</td>
     </tr>
     <tr>
       <td>GRB 260216A</td>
@@ -395,33 +1018,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>LOCLPAR</td>
     </tr>
     <tr>
-      <td>GRB 250621B</td>
-      <td>GRB 250621B</td>
-      <td>2025-06-21 09:13:47.100</td>
-      <td>273.9</td>
-      <td>-24.8</td>
-      <td>174</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>93</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>SVOM/GRM</td>
-      <td>40808</td>
-      <td>gamma GCN 40808: decimal RA/Dec, error phrase</td>
-      <td>GCN 40808 (explicit trigger/T0, prompt instrument; reference GCN 40808)</td>
-      <td></td>
-      <td><a href="circulars/GRB250621B.html">Circulars</a></td>
-      <td></td>
-      <td>GRB250621385</td>
-      <td>SGR250621385</td>
-      <td>SGR</td>
-    </tr>
-    <tr>
       <td>GRB 250614A</td>
       <td>GRB 250614A</td>
       <td>2025-06-14 12:18:05.000</td>
@@ -474,33 +1070,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>GRB250610575</td>
       <td>LOCLPAR2506105</td>
       <td>LOCLPAR</td>
-    </tr>
-    <tr>
-      <td>GRB 250608A</td>
-      <td>GRB 250608A</td>
-      <td>2025-06-08 10:43:55.350</td>
-      <td>268.6</td>
-      <td>-23</td>
-      <td>132</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>93</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>SVOM/GRM</td>
-      <td>40655</td>
-      <td>gamma GCN 40655: decimal RA/Dec, error phrase</td>
-      <td>GCN 40655 (explicit trigger/T0, prompt instrument; reference GCN 40655)</td>
-      <td></td>
-      <td><a href="circulars/GRB250608A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB250608447</td>
-      <td>SGR18062506084</td>
-      <td>SGR</td>
     </tr>
     <tr>
       <td>GRB 250603A</td>
@@ -1016,33 +1585,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>SFLARE</td>
     </tr>
     <tr>
-      <td>GRB 240711A</td>
-      <td>GRB 240711A</td>
-      <td>2024-07-11 17:51:10.000</td>
-      <td>264.9</td>
-      <td>-77.5</td>
-      <td>1362</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>80</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>36849</td>
-      <td>gamma GCN 36849: decimal RA/Dec, error phrase</td>
-      <td>GCN 36849 (explicit trigger/T0, other circular; reference GCN 36849)</td>
-      <td></td>
-      <td><a href="circulars/GRB240711A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB240711744</td>
-      <td>UNCERT24071174</td>
-      <td>UNCERT</td>
-    </tr>
-    <tr>
       <td>GRB 240705A</td>
       <td>GRB 240705A</td>
       <td>2024-07-05 22:24:12.000</td>
@@ -1095,33 +1637,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>GRB240628732</td>
       <td>LOCLPAR2406287</td>
       <td>LOCLPAR</td>
-    </tr>
-    <tr>
-      <td>GRB 240619C</td>
-      <td>GRB 240619C</td>
-      <td>2024-06-19 23:44:51.500</td>
-      <td>350.99</td>
-      <td>-72.469</td>
-      <td>48</td>
-      <td></td>
-      <td>IPN region</td>
-      <td>80</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>0.00000</td>
-      <td>none (Ioffe map)</td>
-      <td>IPN; AstroSat-CZTI; Fermi-GBM; NuSTAR; VZLUSAT-2</td>
-      <td>36711, 36716, 36718, 36781, 37066</td>
-      <td>ipn_box GCN 36781: IPN single error box: centre, half the maximum dimension</td>
-      <td>GCN 36711 (prompt instrument; reference GCN 36711); spread 0 s</td>
-      <td>[{"type": "box", "ra": 350.99, "dec": -72.469, "radius_arcmin": 48.0, "corners": [[352.954, -73.034], [352.985, -72.971], [349.14, -71.884], [349.1, -71.947]], "min_arcmin": 3.2, "circular": 36781}, {"type": "map", "url": "http://www.ioffe.ru/LEA/GRBs/GRB240619_T85480/IPN/", "circular": 36781}]</td>
-      <td><a href="circulars/GRB240619C.html">Circulars</a></td>
-      <td></td>
-      <td>GRB240619984</td>
-      <td>UNCERT24061998</td>
-      <td>UNCERT</td>
     </tr>
     <tr>
       <td>GRB 240605C</td>
@@ -1421,60 +1936,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>LOCLPAR</td>
     </tr>
     <tr>
-      <td>GRB 230218A</td>
-      <td>GRB 230218A</td>
-      <td>2023-02-18 15:46:27.000</td>
-      <td>39.6</td>
-      <td>55.1</td>
-      <td>960</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>62</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>33344, 33345</td>
-      <td>gamma GCN 33344: decimal RA/Dec, error phrase</td>
-      <td>GCN 33344 (explicit trigger/T0, other circular; reference GCN 33344)</td>
-      <td></td>
-      <td><a href="circulars/GRB230218A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB230218657</td>
-      <td>TRANSNT2302186</td>
-      <td>TRANSNT</td>
-    </tr>
-    <tr>
-      <td>GRB 230211A</td>
-      <td>GRB 230211A</td>
-      <td>2023-02-11 17:36:11.000</td>
-      <td>59.2</td>
-      <td>51.7</td>
-      <td>876</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>61</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>33316</td>
-      <td>gamma GCN 33316: decimal RA/Dec, error phrase</td>
-      <td>GCN 33316 (explicit trigger/T0, other circular; reference GCN 33316)</td>
-      <td></td>
-      <td><a href="circulars/GRB230211A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB230211733</td>
-      <td>TRANSNT2302117</td>
-      <td>TRANSNT</td>
-    </tr>
-    <tr>
       <td>GRB 230209A</td>
       <td>GRB 230209A</td>
       <td>2023-02-09 04:28:40.000</td>
@@ -1500,114 +1961,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>GRB230209187</td>
       <td>LOCLPAR2302091</td>
       <td>LOCLPAR</td>
-    </tr>
-    <tr>
-      <td>GRB 230208A</td>
-      <td>GRB 230208A</td>
-      <td>2023-02-08 09:10:08.000</td>
-      <td>81</td>
-      <td>54.7</td>
-      <td>1602</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>61</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>33300</td>
-      <td>gamma GCN 33300: decimal RA/Dec, error phrase</td>
-      <td>GCN 33300 (explicit trigger/T0, other circular; reference GCN 33300)</td>
-      <td></td>
-      <td><a href="circulars/GRB230208A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB230208382</td>
-      <td>TRANSNT2302083</td>
-      <td>TRANSNT</td>
-    </tr>
-    <tr>
-      <td>GRB 230126A</td>
-      <td>GRB 230126A</td>
-      <td>2023-01-26 18:20:44.000</td>
-      <td>96.9</td>
-      <td>-27</td>
-      <td>708</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>61</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM; VZLUSAT-2</td>
-      <td>33225, 33246</td>
-      <td>gamma GCN 33225: decimal RA/Dec, error phrase</td>
-      <td>GCN 33225 (explicit trigger/T0, other circular; reference GCN 33225)</td>
-      <td></td>
-      <td><a href="circulars/GRB230126A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB230126764</td>
-      <td>TRANSNT2301267</td>
-      <td>TRANSNT</td>
-    </tr>
-    <tr>
-      <td>GRB 221104A</td>
-      <td>GRB 221104A</td>
-      <td>2022-11-04 11:19:44.360</td>
-      <td>180.2</td>
-      <td>-22.7</td>
-      <td>702</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>58</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>32920</td>
-      <td>gamma GCN 32920: decimal RA/Dec, error phrase</td>
-      <td>GCN 32920 (explicit trigger/T0, other circular; reference GCN 32920)</td>
-      <td></td>
-      <td><a href="circulars/GRB221104A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB221104472</td>
-      <td>UNCERT22110447</td>
-      <td>UNCERT</td>
-    </tr>
-    <tr>
-      <td>GRB 221013B</td>
-      <td>GRB 221013B</td>
-      <td>2022-10-13 02:23:28.000</td>
-      <td>220.8</td>
-      <td>-36.3</td>
-      <td>876</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>57</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Swift-BAT; Fermi-GBM</td>
-      <td>32726, 32798, 32810</td>
-      <td>gamma GCN 32726: decimal RA/Dec, error phrase</td>
-      <td>GCN 32798 (explicit trigger/T0, prompt instrument; reference GCN 32798)</td>
-      <td></td>
-      <td><a href="circulars/GRB221013B.html">Circulars</a></td>
-      <td></td>
-      <td>GRB221013100</td>
-      <td>UNCERT22101310</td>
-      <td>UNCERT</td>
     </tr>
     <tr>
       <td>GRB 221011A</td>
@@ -1718,60 +2071,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>SFLARE</td>
     </tr>
     <tr>
-      <td>GRB 211225C</td>
-      <td>GRB 211225C</td>
-      <td>2021-12-25 18:14:04.000</td>
-      <td>339.9</td>
-      <td>-59</td>
-      <td>2160</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>46</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>31306, 31307</td>
-      <td>gamma GCN 31306: decimal RA/Dec, error phrase</td>
-      <td>GCN 31306 (explicit trigger/T0, other circular; reference GCN 31306)</td>
-      <td></td>
-      <td><a href="circulars/GRB211225C.html">Circulars</a></td>
-      <td></td>
-      <td>GRB211225760</td>
-      <td>UNCERT21122576</td>
-      <td>UNCERT</td>
-    </tr>
-    <tr>
-      <td>GRB 211008A</td>
-      <td>GRB 211008A</td>
-      <td>2021-10-08 00:00:00.000</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Missing localization</td>
-      <td>43</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>30926</td>
-      <td>no localization published</td>
-      <td>date only (event name / first circular); no trigger time found</td>
-      <td></td>
-      <td><a href="circulars/GRB211008A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB211008665</td>
-      <td>SGR211008665</td>
-      <td>SGR</td>
-    </tr>
-    <tr>
       <td>GRB 210923A</td>
       <td>GRB 210923A</td>
       <td>2021-09-23 11:49:36.000</td>
@@ -1824,195 +2123,6 @@ A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
       <td>GRB210421842</td>
       <td>TGF210421842</td>
       <td>TGF</td>
-    </tr>
-    <tr>
-      <td>GRB 201222A</td>
-      <td>GRB 201222A</td>
-      <td>2020-12-22 00:12:18.000</td>
-      <td>215.7</td>
-      <td>13.5</td>
-      <td>486</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>33</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>29115</td>
-      <td>gamma GCN 29115: decimal RA/Dec, error phrase</td>
-      <td>GCN 29115 (explicit trigger/T0, other circular; reference GCN 29115)</td>
-      <td></td>
-      <td><a href="circulars/GRB201222A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB201222009</td>
-      <td>UNCERT20122200</td>
-      <td>UNCERT</td>
-    </tr>
-    <tr>
-      <td>GRB 200718A</td>
-      <td>GRB 200718A</td>
-      <td>2020-07-18 14:50:52.000</td>
-      <td>295.1</td>
-      <td>-3.9</td>
-      <td>978</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>27</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>28140, 28143</td>
-      <td>gamma GCN 28140: decimal RA/Dec, error phrase</td>
-      <td>GCN 28140 (explicit trigger/T0, other circular; reference GCN 28140)</td>
-      <td></td>
-      <td><a href="circulars/GRB200718A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB200718619</td>
-      <td>SGR200718619</td>
-      <td>SGR</td>
-    </tr>
-    <tr>
-      <td>GRB 200203A</td>
-      <td>GRB 200203A</td>
-      <td>2020-02-03 03:44:03.000</td>
-      <td>273.7</td>
-      <td>3.2</td>
-      <td>1440</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>21</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>26969, 26980</td>
-      <td>gamma GCN 26969: decimal RA/Dec, error phrase</td>
-      <td>GCN 26969 (explicit trigger/T0, other circular; reference GCN 26969)</td>
-      <td></td>
-      <td><a href="circulars/GRB200203A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB200203156</td>
-      <td>SGR200203156</td>
-      <td>SGR</td>
-    </tr>
-    <tr>
-      <td>GRB 191104C</td>
-      <td>GRB 191104C</td>
-      <td>2019-11-04 10:44:26.000</td>
-      <td>289.4</td>
-      <td>22.7</td>
-      <td>150</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>18</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>26157, 26158, 26160, 26165, 26166</td>
-      <td>gamma GCN 26157: decimal RA/Dec, error phrase</td>
-      <td>GCN 26157 (explicit trigger/T0, other circular; reference GCN 26157)</td>
-      <td></td>
-      <td><a href="circulars/GRB191104C.html">Circulars</a></td>
-      <td></td>
-      <td>GRB191104448, GRB191104854</td>
-      <td>SGR191104448, SGR191104854</td>
-      <td>SGR</td>
-    </tr>
-    <tr>
-      <td>GRB 191104B</td>
-      <td>GRB 191104B</td>
-      <td>2019-11-04 09:17:53.000</td>
-      <td>294.3</td>
-      <td>18.9</td>
-      <td>408</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>18</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>26154, 26160</td>
-      <td>gamma GCN 26154: decimal RA/Dec, error phrase</td>
-      <td>GCN 26154 (explicit trigger/T0, other circular; reference GCN 26154)</td>
-      <td></td>
-      <td><a href="circulars/GRB191104B.html">Circulars</a></td>
-      <td></td>
-      <td>GRB191104387</td>
-      <td>SGR191104387</td>
-      <td>SGR</td>
-    </tr>
-    <tr>
-      <td>GRB 191104A</td>
-      <td>GRB 191104A</td>
-      <td>2019-11-04 02:53:31.000</td>
-      <td>271.2</td>
-      <td>18.7</td>
-      <td>1050</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>18</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>26151</td>
-      <td>gamma GCN 26151: decimal RA/Dec, error phrase</td>
-      <td>GCN 26151 (explicit trigger/T0, other circular; reference GCN 26151)</td>
-      <td></td>
-      <td><a href="circulars/GRB191104A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB191104120</td>
-      <td>SGR191104120</td>
-      <td>SGR</td>
-    </tr>
-    <tr>
-      <td>GRB 190626B</td>
-      <td>GRB 190626B</td>
-      <td>2019-06-26 12:36:48.000</td>
-      <td>188</td>
-      <td>38.8</td>
-      <td>1530</td>
-      <td></td>
-      <td>Not in FOV</td>
-      <td>13</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Fermi-GBM</td>
-      <td>24884</td>
-      <td>gamma GCN 24884: decimal RA/Dec, error phrase</td>
-      <td>GCN 24884 (explicit trigger/T0, other circular; reference GCN 24884)</td>
-      <td></td>
-      <td><a href="circulars/GRB190626B.html">Circulars</a></td>
-      <td></td>
-      <td>GRB190626526</td>
-      <td>UNCERT19062652</td>
-      <td>UNCERT</td>
     </tr>
   </tbody>
 </table>
