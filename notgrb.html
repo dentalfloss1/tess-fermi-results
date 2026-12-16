@@ -1,6 +1,5 @@
 <html>
 <head>
-<link rel="stylesheet" href="site.css" data-site-style>
 <meta charset="utf-8">
 <title>Events That Are Not GRBs</title>
 </head>
@@ -15,7 +14,7 @@
     <td>Blind Transients</td>
   </tr>
 </table>
-Last Updated: 2026-12-16 22:28:00.691 UTC.
+Last Updated: 2026-12-16 22:48:38.596 UTC.
 A parquet file of the full table is available <a href="notGRB.parquet">here</a>.
 <h2>Events That Are Not GRBs</h2>
 <p>Non-GRB events (SGRs, magnetar flares, XRBs/Galactic transients, uncertain/retracted alerts, etc.)
@@ -28,147 +27,7 @@ Terrestrial, particle, and solar triggers (TGF, LOCLPAR, DISTPAR, SFLARE) are li
 <h3>In FOV - GBM / coarse region</h3>
 <p>No events in this category.</p>
 <h3>Missing Localization</h3>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Name</th>
-      <th>Aliases</th>
-      <th>Trigger Date</th>
-      <th>RA</th>
-      <th>Dec.</th>
-      <th>Localization (arcmin)</th>
-      <th>Redshift</th>
-      <th>FOV Status</th>
-      <th>TESS Sector</th>
-      <th>Cam</th>
-      <th>CCD</th>
-      <th>Column</th>
-      <th>Row</th>
-      <th>Enclosed Probability</th>
-      <th>IPN CCDs</th>
-      <th>Source Missions</th>
-      <th>Evidence Circulars</th>
-      <th>Localization Evidence</th>
-      <th>Time Source</th>
-      <th>IPN Regions</th>
-      <th>Circulars</th>
-      <th>Candidates</th>
-      <th>Fermi Trigger</th>
-      <th>Catalog Name</th>
-      <th>Trigger Type</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>GRB 250211A</td>
-      <td>GRB 250211A, sb25021103</td>
-      <td>2025-02-11 17:50:32.000</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Missing localization</td>
-      <td>88</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>39296, 39299</td>
-      <td>no localization published</td>
-      <td>manual: GCN 39299 (SVOM/ECLAIRs trigger sb25021103)</td>
-      <td></td>
-      <td><a href="circulars/GRB250211A.html">Circulars</a></td>
-      <td></td>
-      <td>None</td>
-      <td>None</td>
-      <td>manual: GCN 39299 (SVOM trigger sb25021103 retracted: not a GRB (likely Galactic transient))</td>
-    </tr>
-    <tr>
-      <td>GRB 221204.45</td>
-      <td>GRB 221204.45</td>
-      <td>2022-12-04 10:45:05.000</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Missing localization</td>
-      <td>59</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>33018, 33020</td>
-      <td>no localization published</td>
-      <td>manual: GCN 33018 (Swift trigger 1143281 (MASTER obs 10:49:47 UT minus 282 s))</td>
-      <td></td>
-      <td><a href="circulars/GRB221204.45.html">Circulars</a></td>
-      <td></td>
-      <td>None</td>
-      <td>None</td>
-      <td>manual: GCN 33025 (Swift/BAT trigger #1143281 retracted: not a GRB)</td>
-    </tr>
-    <tr>
-      <td>GRB 211008A</td>
-      <td>GRB 211008A</td>
-      <td>2021-10-08 00:00:00.000</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Missing localization</td>
-      <td>43</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>30926</td>
-      <td>no localization published</td>
-      <td>date only (event name / first circular); no trigger time found</td>
-      <td></td>
-      <td><a href="circulars/GRB211008A.html">Circulars</a></td>
-      <td></td>
-      <td>GRB211008665</td>
-      <td>SGR211008665</td>
-      <td>SGR</td>
-    </tr>
-    <tr>
-      <td>GRB 200801C</td>
-      <td>GRB 200801C</td>
-      <td>2020-08-01 20:11:47.400</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Missing localization</td>
-      <td>28</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>28189</td>
-      <td>no localization published</td>
-      <td>manual: GCN 28189 (Swift trigger (BOOTES-2 obs 20:13:18.40 UT minus 91 s))</td>
-      <td></td>
-      <td><a href="circulars/GRB200801C.html">Circulars</a></td>
-      <td></td>
-      <td>None</td>
-      <td>None</td>
-      <td>manual: GCN 28187 (Swift trigger: likely flare from magnetar AX J1846.4-0258)</td>
-    </tr>
-  </tbody>
-</table>
+<p>No events in this category.</p>
 <h3>Not in FOV</h3>
 <table border="1" class="dataframe">
   <thead>
@@ -362,6 +221,33 @@ Terrestrial, particle, and solar triggers (TGF, LOCLPAR, DISTPAR, SFLARE) are li
       <td>GRB250608447</td>
       <td>SGR18062506084</td>
       <td>SGR</td>
+    </tr>
+    <tr>
+      <td>GRB 250211A</td>
+      <td>GRB 250211A, sb25021103</td>
+      <td>2025-02-11 17:50:32.000</td>
+      <td>243.179</td>
+      <td>-52.423</td>
+      <td>3</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>89</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>39296, 39299</td>
+      <td>manual: GCN 39299 (known LMXB counterpart position)</td>
+      <td>manual: GCN 39299 (SVOM/ECLAIRs trigger sb25021103)</td>
+      <td></td>
+      <td><a href="circulars/GRB250211A.html">Circulars</a></td>
+      <td></td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>manual: GCN 39299 (SVOM trigger sb25021103 retracted: not a GRB (likely outburst from Galactic LMXB 4U 1608-52))</td>
     </tr>
     <tr>
       <td>GRB 240711A</td>
@@ -607,6 +493,33 @@ Terrestrial, particle, and solar triggers (TGF, LOCLPAR, DISTPAR, SFLARE) are li
       <td>UNCERT</td>
     </tr>
     <tr>
+      <td>GRB 211008A</td>
+      <td>GRB 211008A</td>
+      <td>2021-10-08 15:57:46.000</td>
+      <td>296.4</td>
+      <td>21.7</td>
+      <td>124</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>43</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>30926</td>
+      <td>manual: GCN 30926 (2.06 deg total (0.5 deg stat + 2 deg sys in quadrature))</td>
+      <td>manual: GCN 30926 (Fermi-GBM trigger 655401471 (SGR211008665) BALROG)</td>
+      <td></td>
+      <td><a href="circulars/GRB211008A.html">Circulars</a></td>
+      <td></td>
+      <td>GRB211008665</td>
+      <td>SGR211008665</td>
+      <td>SGR</td>
+    </tr>
+    <tr>
       <td>GRB 201222A</td>
       <td>GRB 201222A</td>
       <td>2020-12-22 00:12:18.000</td>
@@ -632,6 +545,33 @@ Terrestrial, particle, and solar triggers (TGF, LOCLPAR, DISTPAR, SFLARE) are li
       <td>GRB201222009</td>
       <td>UNCERT20122200</td>
       <td>UNCERT</td>
+    </tr>
+    <tr>
+      <td>GRB 200801C</td>
+      <td>GRB 200801C</td>
+      <td>2020-08-01 20:11:47.400</td>
+      <td>281.63</td>
+      <td>-2.99</td>
+      <td>3</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>28</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>28189</td>
+      <td>manual: GCN 28187 (BAT 90% containment radius)</td>
+      <td>manual: GCN 28189 (Swift trigger (BOOTES-2 obs 20:13:18.40 UT minus 91 s))</td>
+      <td></td>
+      <td><a href="circulars/GRB200801C.html">Circulars</a></td>
+      <td></td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>manual: GCN 28187 (Swift trigger: likely flare from magnetar AX J1846.4-0258)</td>
     </tr>
     <tr>
       <td>GRB 200718A</td>
