@@ -18,3 +18,5 @@ GRB240205852,data gap
 GRB240407042,data gap
 GRB230503847,data gap
 GRB240502906,data gap
+
+GRB260802375,data gap
