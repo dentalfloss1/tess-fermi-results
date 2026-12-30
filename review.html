@@ -15,9 +15,9 @@
     <td>Blind Transients</td>
   </tr>
 </table>
-Last Updated: 2026-12-29 08:03:32.988 UTC.
+Last Updated: 2026-12-30 08:03:57.383 UTC.
 A CSV of this table (with IPN regions) is available <a href="needsReview.csv">here</a>.
-<h2>Non-Fermi / EP events the circular parser could not complete (1)</h2>
+<h2>Non-Fermi / EP events the circular parser could not complete (8)</h2>
 <p>Trigger times and positions come from fixed rules on the GCN circular text. These rows fell through:
 no trigger time is stated in a form the rules read, or no position passed the checks. Corrections go in
 <code>grbpullpush/nonfermi_corrections.csv</code> (Name, Field, Value, Source, Note) and are applied on every run.</p>
@@ -36,6 +36,36 @@ no trigger time is stated in a form the rules read, or no position passed the ch
   </thead>
   <tbody>
     <tr>
+      <td>GRB 261221A</td>
+      <td>non_fermi_grb</td>
+      <td>2026-12-21 11:12:34.000</td>
+      <td>unverified: Fermi trigger not confirmed in NASA HEASARC GBM trigger archive (may be sub-threshold, delayed, or an unverified GCN circular)</td>
+      <td>GCN 46562 (explicit trigger/T0, prompt instrument; reference GCN 46546); spread 108 s</td>
+      <td>optical_candidate GCN 46548: sexagesimal RA/Dec, optical default 1 arcsec</td>
+      <td>46546, 46548, 46549, 46552, 46553, 46554, 46557, 46562, 46572, 46580</td>
+      <td><a href="circulars/GRB261221A.html">Circulars</a></td>
+    </tr>
+    <tr>
+      <td>GRB 261216B</td>
+      <td>non_fermi_grb</td>
+      <td>2026-12-16 10:56:25.000</td>
+      <td>unverified: Fermi trigger not confirmed in NASA HEASARC GBM trigger archive (may be sub-threshold, delayed, or an unverified GCN circular); unverified: SVOM alert not corroborated by an authenticated SVOM Kafka notice (verify on https://fsc.svom.org/ifsc-tools/grb-public); unverified: Einstein Probe alert not corroborated by an authenticated EP WXT Kafka notice or ATel (verify before trusting)</td>
+      <td>GCN 46456 (explicit trigger/T0, prompt instrument; reference GCN 46456)</td>
+      <td>optical_candidate GCN 46458: decimal RA/Dec, error phrase</td>
+      <td>46456, 46457, 46458, 46459, 46460, 46461, 46462, 46463, 46464, 46465, 46467, 46468, 46470, 46471, 46472, 46473, 46479, 46480, 46484, 46492, 46508, 46528</td>
+      <td><a href="circulars/GRB261216B.html">Circulars</a></td>
+    </tr>
+    <tr>
+      <td>GRB 261210A</td>
+      <td>non_fermi_grb</td>
+      <td>2026-12-10 06:36:05.000</td>
+      <td>unverified: SVOM alert not corroborated by an authenticated SVOM Kafka notice (verify on https://fsc.svom.org/ifsc-tools/grb-public)</td>
+      <td>GCN 46440 (explicit trigger/T0, prompt instrument; reference GCN 46435); spread 21 s</td>
+      <td>gamma GCN 46439: decimal RA/Dec, error phrase</td>
+      <td>46435, 46439, 46440, 46446, 46530</td>
+      <td><a href="circulars/GRB261210A.html">Circulars</a></td>
+    </tr>
+    <tr>
       <td>GRB 241128B</td>
       <td>non_fermi_grb</td>
       <td>2024-11-28 05:22:24.000</td>
@@ -44,6 +74,46 @@ no trigger time is stated in a form the rules read, or no position passed the ch
       <td>IPN region only</td>
       <td>38388, 38399</td>
       <td><a href="circulars/GRB241128B.html">Circulars</a></td>
+    </tr>
+    <tr>
+      <td>EP261227</td>
+      <td>ep_only</td>
+      <td>2026-12-27 00:00:00.000</td>
+      <td>no trigger time stated (TESS search skipped); no usable position</td>
+      <td>date only (event name / first circular); no trigger time found</td>
+      <td>no usable position</td>
+      <td>46607, 46609</td>
+      <td><a href="circulars/EP261227.html">Circulars</a></td>
+    </tr>
+    <tr>
+      <td>EP261224b</td>
+      <td>ep_only</td>
+      <td>2026-12-24 10:39:02.000</td>
+      <td>unverified: SVOM alert not corroborated by an authenticated SVOM Kafka notice (verify on https://fsc.svom.org/ifsc-tools/grb-public)</td>
+      <td>GCN 46598 (explicit trigger/T0, prompt instrument; reference GCN 46598); spread 225 s</td>
+      <td>fxt GCN 46598: decimal RA/Dec, error phrase, fxt by error size</td>
+      <td>46586, 46589, 46598, 46604</td>
+      <td><a href="circulars/EP261224b.html">Circulars</a></td>
+    </tr>
+    <tr>
+      <td>EP261221b</td>
+      <td>ep_only</td>
+      <td>2026-12-21 12:16:46.000</td>
+      <td>unverified: Einstein Probe alert not corroborated by an authenticated EP WXT Kafka notice or ATel (verify before trusting)</td>
+      <td>GCN 46556 (prompt instrument; reference GCN 46556)</td>
+      <td>wxt GCN 46556: decimal RA/Dec, error phrase</td>
+      <td>46556, 46560, 46596</td>
+      <td><a href="circulars/EP261221b.html">Circulars</a></td>
+    </tr>
+    <tr>
+      <td>EP261220a</td>
+      <td>ep_only</td>
+      <td>2026-12-20 00:05:03.000</td>
+      <td>unverified: SVOM alert not corroborated by an authenticated SVOM Kafka notice (verify on https://fsc.svom.org/ifsc-tools/grb-public)</td>
+      <td>GCN 46535 (explicit trigger/T0, prompt instrument; reference GCN 46524); spread 88 s</td>
+      <td>fxt GCN 46535: decimal RA/Dec, error phrase</td>
+      <td>46524, 46525, 46529, 46533, 46535, 46536, 46545</td>
+      <td><a href="circulars/EP261220a.html">Circulars</a></td>
     </tr>
   </tbody>
 </table>

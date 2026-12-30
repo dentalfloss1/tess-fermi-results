@@ -15,7 +15,7 @@
     <td>Blind Transients</td>
   </tr>
 </table>
-Last Updated: 2026-12-29 08:03:32.960 UTC.
+Last Updated: 2026-12-30 08:03:57.347 UTC.
 A parquet file of the full table is available <a href="epEvents.parquet">here</a>.
 <h2>EP-only Events</h2>
 <h3>Localized</h3>
@@ -388,7 +388,60 @@ A parquet file of the full table is available <a href="epEvents.parquet">here</a
 <h3>IPN localization overlapping TESS (enclosed probability &gt; 0.55%)</h3>
 <p>No events in this category.</p>
 <h3>Missing Localization</h3>
-<p>No events in this category.</p>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Name</th>
+      <th>Aliases</th>
+      <th>Trigger Date</th>
+      <th>RA</th>
+      <th>Dec.</th>
+      <th>Localization (arcmin)</th>
+      <th>Redshift</th>
+      <th>FOV Status</th>
+      <th>TESS Sector</th>
+      <th>Cam</th>
+      <th>CCD</th>
+      <th>Column</th>
+      <th>Row</th>
+      <th>Enclosed Probability</th>
+      <th>IPN CCDs</th>
+      <th>Source Missions</th>
+      <th>Evidence Circulars</th>
+      <th>Localization Evidence</th>
+      <th>Time Source</th>
+      <th>IPN Regions</th>
+      <th>Circulars</th>
+      <th>Candidates</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>EP261227</td>
+      <td>EP261227</td>
+      <td>2026-12-27 00:00:00.000</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Missing localization</td>
+      <td>112</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>EP-WXT</td>
+      <td>46607, 46609</td>
+      <td>no usable position</td>
+      <td>date only (event name / first circular); no trigger time found</td>
+      <td></td>
+      <td><a href="circulars/EP261227.html">Circulars</a></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 <h3>Not in FOV</h3>
 <table border="1" class="dataframe">
   <thead>
@@ -418,6 +471,102 @@ A parquet file of the full table is available <a href="epEvents.parquet">here</a
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>EP261224b</td>
+      <td>EP261224b</td>
+      <td>2026-12-24 10:39:02.000</td>
+      <td>77.4656</td>
+      <td>-5.8599</td>
+      <td>0.167</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>112</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>SVOM/VT; EP-WXT</td>
+      <td>46586, 46589, 46598, 46604</td>
+      <td>fxt GCN 46598: decimal RA/Dec, error phrase, fxt by error size</td>
+      <td>GCN 46598 (explicit trigger/T0, prompt instrument; reference GCN 46598); spread 225 s</td>
+      <td></td>
+      <td><a href="circulars/EP261224b.html">Circulars</a></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EP261224a</td>
+      <td>EP261224a</td>
+      <td>2026-12-24 10:27:39.000</td>
+      <td>56.3458</td>
+      <td>-26.4683</td>
+      <td>0.167</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>112</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>EP-WXT; EP-FXT</td>
+      <td>46583, 46588, 46591, 46594, 46599</td>
+      <td>fxt GCN 46599: decimal RA/Dec, error phrase</td>
+      <td>GCN 46583 (explicit trigger/T0, prompt instrument; reference GCN 46583)</td>
+      <td></td>
+      <td><a href="circulars/EP261224a.html">Circulars</a></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EP261221b</td>
+      <td>EP261221b</td>
+      <td>2026-12-21 12:16:46.000</td>
+      <td>97.818</td>
+      <td>25.109</td>
+      <td>2.46</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>111</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>EP-WXT; EP-FXT</td>
+      <td>46556, 46560, 46596</td>
+      <td>wxt GCN 46556: decimal RA/Dec, error phrase</td>
+      <td>GCN 46556 (prompt instrument; reference GCN 46556)</td>
+      <td></td>
+      <td><a href="circulars/EP261221b.html">Circulars</a></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EP261220a</td>
+      <td>EP261220a</td>
+      <td>2026-12-20 00:05:03.000</td>
+      <td>96.43735</td>
+      <td>64.5167</td>
+      <td>0.167</td>
+      <td></td>
+      <td>Not in FOV</td>
+      <td>111</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>SVOM/VT; EP-WXT; EP-FXT</td>
+      <td>46524, 46525, 46529, 46533, 46535, 46536, 46545</td>
+      <td>fxt GCN 46535: decimal RA/Dec, error phrase</td>
+      <td>GCN 46535 (explicit trigger/T0, prompt instrument; reference GCN 46524); spread 88 s</td>
+      <td></td>
+      <td><a href="circulars/EP261220a.html">Circulars</a></td>
+      <td></td>
+    </tr>
     <tr>
       <td>EP261126a</td>
       <td>EP261126a</td>
