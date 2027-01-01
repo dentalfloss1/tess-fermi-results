@@ -15,9 +15,9 @@
     <td>Blind Transients</td>
   </tr>
 </table>
-Last Updated: 2026-12-31 08:03:32.421 UTC.
+Last Updated: 2027-01-01 08:03:38.127 UTC.
 A CSV of this table (with IPN regions) is available <a href="needsReview.csv">here</a>.
-<h2>Non-Fermi / EP events the circular parser could not complete (8)</h2>
+<h2>Non-Fermi / EP events the circular parser could not complete (10)</h2>
 <p>Trigger times and positions come from fixed rules on the GCN circular text. These rows fell through:
 no trigger time is stated in a form the rules read, or no position passed the checks. Corrections go in
 <code>grbpullpush/nonfermi_corrections.csv</code> (Name, Field, Value, Source, Note) and are applied on every run.</p>
@@ -35,6 +35,16 @@ no trigger time is stated in a form the rules read, or no position passed the ch
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>GRB 261229B</td>
+      <td>non_fermi_grb</td>
+      <td>2026-12-29 21:01:07.000</td>
+      <td>unverified: Einstein Probe alert not corroborated by an authenticated EP WXT Kafka notice or ATel (verify before trusting)</td>
+      <td>GCN 46622 (explicit trigger/T0, prompt instrument; reference GCN 46622)</td>
+      <td>optical_candidate GCN 46624: decimal RA/Dec, error phrase</td>
+      <td>46622, 46623, 46624, 46625, 46626, 46627, 46628, 46629, 46639</td>
+      <td><a href="circulars/GRB261229B.html">Circulars</a></td>
+    </tr>
     <tr>
       <td>GRB 261221A</td>
       <td>non_fermi_grb</td>
@@ -74,6 +84,16 @@ no trigger time is stated in a form the rules read, or no position passed the ch
       <td>IPN region only</td>
       <td>38388, 38399</td>
       <td><a href="circulars/GRB241128B.html">Circulars</a></td>
+    </tr>
+    <tr>
+      <td>EP261229a</td>
+      <td>ep_only</td>
+      <td>2026-12-29 05:50:41.000</td>
+      <td>unverified: Einstein Probe alert not corroborated by an authenticated EP WXT Kafka notice or ATel (verify before trusting)</td>
+      <td>GCN 46634 (explicit trigger/T0, prompt instrument; reference GCN 46634)</td>
+      <td>wxt GCN 46634: decimal RA/Dec, error phrase</td>
+      <td>46634, 46638</td>
+      <td><a href="circulars/EP261229a.html">Circulars</a></td>
     </tr>
     <tr>
       <td>EP261227</td>
